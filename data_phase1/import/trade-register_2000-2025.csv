@@ -1,0 +1,567 @@
+Transfers of major conventional arms from All countries  to South Korea  . Deals with deliveries made for the year range '2000' to '2025' 
+A '?' in a column indicates uncertain data. The 'Deliveries in the Year Range' and the 'Year(s) of deliveries' refer only to deliveries in the selected year(s).
+An empty field for 'Number ordered' indicates that data is not yet available.
+SIPRI trend-indicator values (TIVs) are in millions.
+An empty field for 'SIPRI TIV for total order' indicates that data (on the number ordered and/or the TIV per unit) is not available.
+A '0' for 'SIPRI TIV of delivered weapons' indicates that the volume of deliveries is between 0 and 0.5 million SIPRI TIV; and an empty field indicates that no deliveries have been identified.
+Figures may not add up to stated totals due to the conventions of rounding.
+For the method used for the SIPRI TIV and explanations of the conventions; abbreviations and acronyms see <https://www.sipri.org/databases/armstransfers/sources-and-methods>.
+
+Source: SIPRI Arms Transfers Database (c) SIPRI.
+Data generated: 8 Jul 2026 7:32:38 AM
+SIPRI AT Database ID,Supplier,Recipient,Designation,Description,Armament category,Order date,Order date is estimate,Deliveries in the Year Range,Deliveries in the Year Range is estimate,Delivery year,Delivery year is estimate,Status,SIPRI estimate,TIV deal unit,TIV delivery values,Local production
+58343,Israel,South Korea,Heron UAV,reconnaissance drone,Aircraft,2015,Yes,3,Yes,2016,No,New,3,3,9,No
+63036,United States,South Korea,AIM-120D AMRAAM,long-range air-to-air missile,Missiles,2019,Yes,30,Yes,2021,Yes,New,0.8,0.8,24,No
+63036,United States,South Korea,AIM-120D AMRAAM,long-range air-to-air missile,Missiles,2019,Yes,30,Yes,2022,Yes,New,0.8,0.8,24,No
+59906,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2020,Yes,12,Yes,2021,Yes,New,1,1,12,No
+59906,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2020,Yes,7,Yes,2022,Yes,New,1,1,7,No
+68314,United States,South Korea,Mk-45-4 127mm,naval gun,Naval weapons,2019,Yes,1,,2024,,New,7.5,7.5,7.5,Yes
+68315,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,2020,,2,,2024,,New,1.2,1.2,2.4,No
+35806,United States,South Korea,AGM-65 Maverick,air-to-surface missile,Missiles,2002,Yes,3,Yes,2003,Yes,New,0.15,0.15,0.45,No
+37308,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,1999,Yes,2,No,2003,No,New,7,7,14,No
+37308,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,1999,Yes,2,No,2004,No,New,7,7,14,No
+37308,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,1999,Yes,2,No,2005,No,New,7,7,14,No
+37305,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,1993,Yes,2,No,2000,No,New,7,7,14,No
+37311,Germany,South Korea,DSQS-21,anti-submarine sonar,Sensors,1993,Yes,1,No,2000,No,New,5,5,5,No
+37309,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,1999,Yes,2,No,2003,No,New,1.2,1.2,2.4,No
+37309,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,1999,Yes,2,No,2004,No,New,1.2,1.2,2.4,No
+37309,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,1999,Yes,2,No,2005,Yes,New,1.2,1.2,2.4,No
+37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,5,Yes,2000,No,New,0.35,0.35,1.75,No
+37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,20,Yes,2001,No,New,0.35,0.35,7,No
+37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,20,Yes,2002,No,New,0.35,0.35,7,No
+37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,20,Yes,2003,No,New,0.35,0.35,7,No
+37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,15,Yes,2004,No,New,0.35,0.35,5.25,No
+37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,10,Yes,2005,No,New,0.35,0.35,3.5,No
+37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,10,Yes,2006,No,New,0.35,0.35,3.5,No
+37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,5,Yes,2007,No,New,0.35,0.35,1.75,No
+37978,United States,South Korea,AQS-13F,anti-submarine sonar,Sensors,1997,No,7,No,2000,No,New,1.5,1.5,10.5,No
+37978,United States,South Korea,AQS-13F,anti-submarine sonar,Sensors,1997,No,3,Yes,2001,No,New,1.5,1.5,4.5,No
+38057,United States,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,1997,No,4,No,2001,No,New,0.5,0.5,2,No
+38057,United States,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,1997,No,12,No,2002,No,New,0.5,0.5,6,No
+38420,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2006,No,30,No,2007,Yes,New,0.14,0.14,4.2,No
+39032,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2006,No,18,Yes,2007,No,New,1,1,18,No
+39032,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2006,No,8,Yes,2008,Yes,New,1,1,8,No
+52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,6,Yes,2018,No,New,55,55,330,No
+52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,10,Yes,2019,No,New,55,55,550,No
+52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,10,Yes,2020,No,New,55,55,550,No
+52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,10,Yes,2021,No,New,55,55,550,No
+52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,4,Yes,2022,No,New,55,55,220,No
+37942,France,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,2022,Yes,4,Yes,2024,,New,0.5,0.5,2,Yes
+37942,France,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,2022,Yes,4,Yes,2025,,New,0.5,0.5,2,Yes
+63185,United Kingdom,South Korea,Meteor MI,long-range air-to-air missile,Missiles,2024,No,,,,,New,0.8,0.8,,No
+60694,United States,South Korea,MH-60R Seahawk -,anti-submarine helicopter,Aircraft,2021,No,3,Yes,2024,,New,16.5,16.5,49.5,No
+60694,United States,South Korea,MH-60R Seahawk -,anti-submarine helicopter,Aircraft,2021,No,9,Yes,2025,,New,16.5,16.5,148.5,No
+50588,Brazil,South Korea,C-390 Millennium -,transport aircraft,Aircraft,2024,Yes,,,,,New,54,54,,Yes
+32134,France,South Korea,A-330 MRTT -,tanker/transport aircraft,Aircraft,2016,No,4,No,2019,No,New,98,98,392,No
+29999,United States,South Korea,P-3CUP Orion,anti-submarine aircraft,Aircraft,2005,No,8,No,2010,No,New,75,75,600,No
+54422,France,South Korea,Falcon-2000,transport aircraft,Aircraft,2011,Yes,2,Yes,2017,No,New,17.25,17.25,34.5,No
+54277,United States,South Korea,F-414 (10000),turbofan,Engines,2024,Yes,,,,,New,2.5,2.5,,Yes
+52565,United States,South Korea,SPY-1D,air-search radar,Sensors,2016,No,1,,2024,,New,22,22,22,No
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,40,Yes,2000,Yes,New,3.5,3.5,140,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50,Yes,2001,No,New,3.5,3.5,175,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50,Yes,2002,No,New,3.5,3.5,175,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50,Yes,2003,No,New,3.5,3.5,175,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50,Yes,2004,No,New,3.5,3.5,175,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50,Yes,2005,No,New,3.5,3.5,175,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50,Yes,2006,No,New,3.5,3.5,175,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50,Yes,2007,No,New,3.5,3.5,175,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,44,Yes,2008,No,New,3.5,3.5,154,Yes
+24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,40,Yes,2009,No,New,3.5,3.5,140,Yes
+40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1,No,2014,No,New,275,275,275,Yes
+40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1,No,2016,No,New,275,275,275,Yes
+40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1,No,2017,No,New,275,275,275,Yes
+40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1,No,2018,No,New,275,275,275,Yes
+40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1,No,2019,No,New,275,275,275,Yes
+40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1,No,2020,No,New,275,275,275,Yes
+56247,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2014,Yes,11,Yes,2016,No,New,0.6,0.6,6.6,No
+56247,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2014,Yes,79,Yes,2017,Yes,New,0.6,0.6,47.4,No
+56247,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2014,Yes,184,Yes,2018,No,New,0.6,0.6,110.4,No
+50819,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2009,No,8,Yes,2013,No,New,2,2,16,No
+50819,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2009,No,12,Yes,2014,No,New,2,2,24,No
+50819,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2009,No,20,Yes,2015,Yes,New,2,2,40,No
+50819,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2009,No,20,Yes,2016,Yes,New,2,2,40,No
+66771,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,2019,Yes,1,,2024,,New,20,20,20,No
+58873,United Kingdom,South Korea,Trent-700 (31000),turbofan,Engines,2016,No,8,No,2019,No,New,6,6,48,No
+54362,United States,South Korea,F-404 (8000),turbofan,Engines,2013,No,8,Yes,2013,No,New,2.2,2.2,17.6,Yes
+54362,United States,South Korea,F-404 (8000),turbofan,Engines,2013,No,12,Yes,2014,No,New,2.2,2.2,26.4,Yes
+54362,United States,South Korea,F-404 (8000),turbofan,Engines,2013,No,20,Yes,2015,No,New,2.2,2.2,44,Yes
+54362,United States,South Korea,F-404 (8000),turbofan,Engines,2013,No,20,Yes,2016,No,New,2.2,2.2,44,Yes
+34444,United States,South Korea,C-130J Hercules,transport aircraft,Aircraft,2010,No,4,No,2014,No,New,40,40,160,No
+53156,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2011,No,4,Yes,2013,Yes,New,4,4,16,Yes
+53156,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2011,No,5,Yes,2014,Yes,New,4,4,20,Yes
+53156,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2011,No,5,Yes,2015,Yes,New,4,4,20,Yes
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,35,Yes,2000,No,New,0.16,0.16,5.6,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,35,Yes,2001,No,New,0.16,0.16,5.6,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,35,Yes,2002,No,New,0.16,0.16,5.6,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,35,Yes,2003,No,New,0.16,0.16,5.6,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,40,Yes,2004,No,New,0.16,0.16,6.4,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,50,Yes,2005,No,New,0.16,0.16,8,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,50,Yes,2006,No,New,0.16,0.16,8,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,55,Yes,2007,No,New,0.16,0.16,8.8,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,60,Yes,2008,No,New,0.16,0.16,9.6,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2009,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2010,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2011,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2012,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2013,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2014,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2015,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2016,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2017,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2018,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2019,No,New,0.16,0.16,12,No
+37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75,Yes,2020,No,New,0.16,0.16,12,No
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,44,Yes,2008,No,New,0.3,0.3,13.2,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,40,Yes,2009,No,New,0.3,0.3,12,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,50,Yes,2007,No,New,0.3,0.3,15,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,67,Yes,2005,No,New,0.3,0.3,20.1,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,60,Yes,2006,No,New,0.3,0.3,18,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,68,Yes,2004,No,New,0.3,0.3,20.4,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,50,Yes,2002,No,New,0.3,0.3,15,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,50,Yes,2003,No,New,0.3,0.3,15,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,50,Yes,2001,No,New,0.3,0.3,15,Yes
+34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,40,Yes,2000,Yes,New,0.3,0.3,12,Yes
+52387,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,2012,No,40,Yes,2014,No,New,0.3,0.3,12,No
+52387,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,2012,No,60,Yes,2015,No,New,0.3,0.3,18,No
+67255,United States,South Korea,V-2500 (12500),turbofan,Engines,2023,Yes,,,,,New,3,3,,No
+8546,France,South Korea,ship engine 8001-11000,ship engine,Engines,2002,Yes,4,No,2007,No,New,3,3,12,Yes
+60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,2,No,2017,No,New,1.5,1.5,3,No
+60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,6,Yes,2019,No,New,1.5,1.5,9,No
+60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,8,Yes,2020,No,New,1.5,1.5,12,No
+60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,8,Yes,2021,No,New,1.5,1.5,12,No
+60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,8,Yes,2022,No,New,1.5,1.5,12,No
+66025,United States,South Korea,CH-47F,transport helicopter,Aircraft,2023,No,,,,,New,20,20,,No
+62901,United States,South Korea,Phalanx,naval gun,Naval weapons,2015,Yes,2,No,2021,No,New,7,7,14,No
+62903,France,South Korea,ship engine 6001-8000,ship engine,Engines,2015,Yes,4,No,2021,No,New,2.5,2.5,10,No
+60939,United Kingdom,South Korea,MT-30 (50000),gas turbine,Engines,2017,No,3,No,2021,No,New,12,12,36,No
+62925,United States,South Korea,Mk-54 LWT,anti-submarine torpedo,Missiles,2020,No,16,Yes,2022,Yes,New,0.5,0.5,8,No
+62925,United States,South Korea,Mk-54 LWT,anti-submarine torpedo,Missiles,2020,No,15,Yes,2023,Yes,New,0.5,0.5,7.5,No
+61054,United States,South Korea,Mk-45-4 127mm,naval gun,Naval weapons,2012,Yes,1,No,2018,No,New,7.5,7.5,7.5,No
+61055,United States,South Korea,Mk-45-4 127mm,naval gun,Naval weapons,2017,Yes,3,No,2021,No,New,7.5,7.5,22.5,No
+61055,United States,South Korea,Mk-45-4 127mm,naval gun,Naval weapons,2017,Yes,4,No,2023,No,New,7.5,7.5,30,No
+61052,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,2012,Yes,2,No,2018,No,New,1.2,1.2,2.4,No
+55108,United Kingdom,South Korea,MT-30 (50000),gas turbine,Engines,2012,No,1,No,2018,No,New,12,12,12,No
+58236,United States,South Korea,Patriot-3 SAMS,surface-to-air missile system,Air-defence systems,2015,Yes,1,Yes,2017,Yes,New,55,55,55,No
+58236,United States,South Korea,Patriot-3 SAMS,surface-to-air missile system,Air-defence systems,2015,Yes,2,Yes,2018,No,New,55,55,110,No
+58236,United States,South Korea,Patriot-3 SAMS,surface-to-air missile system,Air-defence systems,2015,Yes,3,Yes,2019,No,New,55,55,165,No
+58236,United States,South Korea,Patriot-3 SAMS,surface-to-air missile system,Air-defence systems,2015,Yes,2,Yes,2020,No,New,55,55,110,No
+62988,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2019,Yes,4,,2024,,New,7,7,28,No
+61189,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2012,Yes,4,No,2014,No,New,2.5,2.5,10,No
+61189,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2012,Yes,4,No,2017,No,New,2.5,2.5,10,No
+61189,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2012,Yes,8,No,2018,No,New,2.5,2.5,20,No
+63695,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2020,Yes,1,No,2023,No,New,2,2,2,No
+63695,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2020,Yes,4,Yes,2024,,New,2,2,8,No
+63695,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2020,Yes,4,Yes,2025,,New,2,2,8,No
+63694,United States,South Korea,F-404 (8000),turbofan,Engines,2020,Yes,1,Yes,2023,No,New,2.2,2.2,2.2,Yes
+63694,United States,South Korea,F-404 (8000),turbofan,Engines,2020,Yes,4,Yes,2024,,New,2.2,2.2,8.8,Yes
+63694,United States,South Korea,F-404 (8000),turbofan,Engines,2020,Yes,4,Yes,2025,,New,2.2,2.2,8.8,Yes
+20260,United States,South Korea,F-100 EN (12000),turbofan,Engines,1991,No,3,Yes,2000,Yes,New,3.25,3.25,9.75,Yes
+20260,United States,South Korea,F-100 EN (12000),turbofan,Engines,1991,No,3,Yes,2001,Yes,New,3.25,3.25,9.75,Yes
+21033,Netherlands,South Korea,STIR,fire-control radar,Sensors,1992,Yes,2,No,2000,No,New,4.5,4.5,9,Yes
+21116,Germany,South Korea,Type-209-1200,submarine,Ships,1994,No,1,No,2001,Yes,New,110,110,110,Yes
+21116,Germany,South Korea,Type-209-1200,submarine,Ships,1994,No,1,No,2000,No,New,110,110,110,Yes
+22038,Netherlands,South Korea,MW-08,air-search radar,Sensors,1994,No,1,No,2000,No,New,6,6,6,Yes
+24105,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,1995,No,17,Yes,2000,No,New,1,1,17,Yes
+24105,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,1995,No,1,Yes,2001,No,New,1,1,1,Yes
+26478,Netherlands,South Korea,MW-08,air-search radar,Sensors,1999,No,1,No,2005,Yes,New,6,6,6,Yes
+26478,Netherlands,South Korea,MW-08,air-search radar,Sensors,1999,No,1,No,2003,No,New,6,6,6,Yes
+26478,Netherlands,South Korea,MW-08,air-search radar,Sensors,1999,No,1,No,2004,No,New,6,6,6,Yes
+26479,Netherlands,South Korea,STIR,fire-control radar,Sensors,1999,No,2,No,2005,Yes,New,4.5,4.5,9,Yes
+26479,Netherlands,South Korea,STIR,fire-control radar,Sensors,1999,No,2,No,2004,No,New,4.5,4.5,9,Yes
+26479,Netherlands,South Korea,STIR,fire-control radar,Sensors,1999,No,2,No,2003,No,New,4.5,4.5,9,Yes
+26480,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,1999,No,1,No,2005,Yes,New,5.25,5.25,5.25,Yes
+26480,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,1999,No,1,No,2003,No,New,5.25,5.25,5.25,Yes
+26480,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,1999,No,1,No,2004,No,New,5.25,5.25,5.25,Yes
+27312,Germany,South Korea,Bo-105,light helicopter,Aircraft,1997,No,10,No,2000,No,New,1.2,1.2,12,Yes
+29374,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2002,No,4,No,2005,No,New,70,70,280,Yes
+29374,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2002,No,14,No,2006,No,New,70,70,980,Yes
+29374,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2002,No,10,No,2008,No,New,70,70,700,Yes
+29374,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2002,No,12,Yes,2007,No,New,70,70,840,Yes
+31436,United States,South Korea,TPS-77,air-search radar,Sensors,2000,No,4,Yes,2002,No,New,11,11,44,Yes
+30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,12,Yes,2002,No,New,1,1,12,Yes
+30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,12,Yes,2003,No,New,1,1,12,Yes
+30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,12,Yes,2004,No,New,1,1,12,Yes
+30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,12,Yes,2005,No,New,1,1,12,Yes
+30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,9,Yes,2006,No,New,1,1,9,Yes
+30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,10,Yes,2001,Yes,New,1,1,10,Yes
+33678,United States,South Korea,TPS-77,air-search radar,Sensors,2002,No,3,Yes,2004,Yes,New,11,11,33,Yes
+40330,Netherlands,South Korea,MW-08,air-search radar,Sensors,2003,Yes,1,No,2007,No,New,6,6,6,Yes
+40283,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2007,No,3,Yes,2009,No,New,4,4,12,Yes
+40283,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2007,No,3,Yes,2010,Yes,New,4,4,12,Yes
+64074,United States,South Korea,JDAM,guided bomb,Missiles,2018,No,1132,Yes,2019,No,New,0.02,0.02,22.64,No
+50748,United States,South Korea,SPG-62,fire-control radar,Sensors,2002,Yes,3,No,2010,No,New,4.5,4.5,13.5,No
+50748,United States,South Korea,SPG-62,fire-control radar,Sensors,2002,Yes,3,No,2008,No,New,4.5,4.5,13.5,No
+50748,United States,South Korea,SPG-62,fire-control radar,Sensors,2002,Yes,3,No,2012,No,New,4.5,4.5,13.5,No
+50749,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2002,Yes,4,No,2010,No,New,7,7,28,No
+50749,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2002,Yes,4,No,2008,No,New,7,7,28,No
+50749,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2002,Yes,4,No,2012,No,New,7,7,28,No
+50750,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2002,Yes,1,No,2008,No,New,5.25,5.25,5.25,No
+50750,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2002,Yes,1,No,2010,No,New,5.25,5.25,5.25,No
+50750,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2002,Yes,1,No,2012,No,New,5.25,5.25,5.25,No
+50756,United States,South Korea,SPS-67,sea-search radar,Sensors,2002,Yes,1,No,2008,No,New,1,1,1,No
+50756,United States,South Korea,SPS-67,sea-search radar,Sensors,2002,Yes,1,No,2010,No,New,1,1,1,No
+50756,United States,South Korea,SPS-67,sea-search radar,Sensors,2002,Yes,1,No,2012,No,New,1,1,1,No
+50757,United States,South Korea,SQS-53,anti-submarine sonar,Sensors,2002,Yes,1,No,2010,No,New,7.5,7.5,7.5,No
+50757,United States,South Korea,SQS-53,anti-submarine sonar,Sensors,2002,Yes,1,No,2008,No,New,7.5,7.5,7.5,No
+50757,United States,South Korea,SQS-53,anti-submarine sonar,Sensors,2002,Yes,1,No,2012,No,New,7.5,7.5,7.5,No
+40143,Netherlands,South Korea,SMART,air-search radar,Sensors,2003,No,1,No,2007,No,New,12.5,12.5,12.5,No
+60772,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2018,No,30,Yes,2020,Yes,New,0.18,0.18,5.4,No
+60772,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2018,No,30,Yes,2021,Yes,New,0.18,0.18,5.4,No
+40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,83,Yes,2011,Yes,Second hand,0.75,0.3,24.9,No
+40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,82,Yes,2008,No,Second hand,0.75,0.3,24.6,No
+40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,83,Yes,2009,Yes,Second hand,0.75,0.3,24.9,No
+40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,69,Yes,2012,No,Second hand,0.75,0.3,20.7,No
+40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,83,Yes,2010,Yes,Second hand,0.75,0.3,24.9,No
+59897,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2016,Yes,17,No,2021,No,New,0.3,0.3,5.1,No
+51216,Israel,South Korea,EL/M-2080 Green Pine,air-search radar,Sensors,2009,No,2,No,2012,No,New,17.5,17.5,35,No
+24103,United States,South Korea,RH-800RA,reconnaissance aircraft,Aircraft,1996,No,4,No,2000,No,New,30,30,120,No
+24103,United States,South Korea,RH-800RA,reconnaissance aircraft,Aircraft,1996,No,4,Yes,2001,No,New,30,30,120,No
+52568,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2009,Yes,1,No,2013,No,New,5.25,5.25,5.25,No
+52568,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2009,Yes,1,No,2014,No,New,5.25,5.25,5.25,No
+52568,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2009,Yes,2,No,2015,No,New,5.25,5.25,10.5,No
+52568,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2009,Yes,2,No,2016,No,New,5.25,5.25,10.5,No
+63739,Spain,South Korea,PSR-2,air-search radar,Sensors,2020,No,,,,,New,0,0,,No
+53900,United States,South Korea,Phalanx,naval gun,Naval weapons,2011,No,1,No,2013,No,New,7,7,7,No
+53900,United States,South Korea,Phalanx,naval gun,Naval weapons,2011,No,1,No,2014,No,New,7,7,7,No
+53900,United States,South Korea,Phalanx,naval gun,Naval weapons,2011,No,2,No,2015,No,New,7,7,14,No
+53900,United States,South Korea,Phalanx,naval gun,Naval weapons,2011,No,2,No,2016,No,New,7,7,14,No
+54338,Germany,South Korea,ship engine 4001-6000,ship engine,Engines,2011,No,1,No,2017,No,New,1.5,1.5,1.5,No
+54338,Germany,South Korea,ship engine 4001-6000,ship engine,Engines,2011,No,1,No,2018,No,New,1.5,1.5,1.5,No
+54338,Germany,South Korea,ship engine 4001-6000,ship engine,Engines,2011,No,1,No,2021,No,New,1.5,1.5,1.5,No
+54449,United States,South Korea,GBU-28,guided bomb,Missiles,2011,No,150,Yes,2013,Yes,New,0.1,0.1,15,No
+55721,United States,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,2012,Yes,16,Yes,2016,No,New,0.5,0.5,8,No
+56045,United States,South Korea,APG-78 Longbow,combat helicopter radar,Sensors,2013,No,6,Yes,2017,No,New,3,3,18,No
+56042,United States,South Korea,aircraft engine 2001-3000,aircraft engine,Engines,2013,No,2,Yes,2016,Yes,New,0.75,0.75,1.5,No
+24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8,Yes,2000,No,New,10,10,80,Yes
+24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8,Yes,2001,No,New,10,10,80,Yes
+24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8,Yes,2002,No,New,10,10,80,Yes
+24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8,Yes,2003,No,New,10,10,80,Yes
+24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8,Yes,2004,No,New,10,10,80,Yes
+24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,2,Yes,2005,Yes,New,10,10,20,Yes
+28207,United States,South Korea,F-16C Block-50,fighter/ground-attack aircraft,Aircraft,2000,No,10,Yes,2003,No,New,31,31,310,Yes
+28207,United States,South Korea,F-16C Block-50,fighter/ground-attack aircraft,Aircraft,2000,No,10,Yes,2004,No,New,31,31,310,Yes
+32331,United States,South Korea,AGM-84H SLAM-ER,air-to-surface missile,Missiles,2003,Yes,18,No,2006,No,New,1.25,1.25,22.5,No
+32331,United States,South Korea,AGM-84H SLAM-ER,air-to-surface missile,Missiles,2003,Yes,18,Yes,2007,No,New,1.25,1.25,22.5,No
+32331,United States,South Korea,AGM-84H SLAM-ER,air-to-surface missile,Missiles,2003,Yes,11,Yes,2008,No,New,1.25,1.25,13.75,No
+35020,United States,South Korea,F-404 (8000),turbofan,Engines,2003,Yes,10,Yes,2006,No,New,2.2,2.2,22,No
+35020,United States,South Korea,F-404 (8000),turbofan,Engines,2003,Yes,12,Yes,2007,No,New,2.2,2.2,26.4,No
+35020,United States,South Korea,F-404 (8000),turbofan,Engines,2003,Yes,5,Yes,2008,No,New,2.2,2.2,11,No
+36325,United States,South Korea,RQ-4 Global Hawk,reconnaissance drone,Aircraft,2014,No,1,No,2019,No,New,35,35,35,Yes
+36325,United States,South Korea,RQ-4 Global Hawk,reconnaissance drone,Aircraft,2014,No,3,No,2020,No,New,35,35,105,Yes
+36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,2,No,2008,No,New,2.5,2.5,5,No
+36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,14,No,2011,No,New,2.5,2.5,35,No
+36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,2,No,2012,No,New,2.5,2.5,5,No
+36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,6,No,2013,No,New,2.5,2.5,15,No
+36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,10,No,2014,No,New,2.5,2.5,25,No
+36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,2,No,2018,No,New,2.5,2.5,5,No
+36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,10,Yes,2014,No,New,1.5,1.5,15,No
+36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,6,No,2013,No,New,1.5,1.5,9,No
+36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,2,No,2012,No,New,1.5,1.5,3,No
+36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,14,No,2011,No,New,1.5,1.5,21,No
+36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,2,No,2008,No,New,1.5,1.5,3,No
+36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,2,No,2018,No,New,1.5,1.5,3,No
+36602,United States,South Korea,Paveway,guided bomb,Missiles,2004,No,50,Yes,2005,Yes,New,0.02,0.02,1,No
+36874,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2004,Yes,53,Yes,2008,Yes,New,0.3,0.3,15.9,No
+36874,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2004,Yes,53,Yes,2007,Yes,New,0.3,0.3,15.9,No
+36874,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2004,Yes,53,Yes,2006,Yes,New,0.3,0.3,15.9,No
+50127,Germany,South Korea,AIM-9L/I Sidewinder,short-range air-to-air missile,Missiles,2010,Yes,88,Yes,2012,No,New,0.12,0.12,10.56,No
+50280,United States,South Korea,JDAM,guided bomb,Missiles,2008,Yes,140,Yes,2010,No,New,0.02,0.02,2.8,No
+50280,United States,South Korea,JDAM,guided bomb,Missiles,2008,Yes,140,Yes,2011,Yes,New,0.02,0.02,2.8,No
+50281,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2008,Yes,1,Yes,2012,Yes,New,0.6,0.6,0.6,No
+50281,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2008,Yes,12,No,2011,No,New,0.6,0.6,7.2,No
+50281,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2008,Yes,26,No,2014,No,New,0.6,0.6,15.6,No
+50281,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2008,Yes,86,Yes,2015,Yes,New,0.6,0.6,51.6,No
+51218,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2010,No,62,Yes,2012,Yes,New,0.3,0.3,18.6,No
+51625,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2012,No,3,No,2012,No,New,0.18,0.18,0.54,No
+51625,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2012,No,52,Yes,2013,No,New,0.18,0.18,9.36,No
+54627,United States,South Korea,Paveway,guided bomb,Missiles,2011,No,150,Yes,2013,Yes,New,0.02,0.02,3,No
+54628,United States,South Korea,Paveway,guided bomb,Missiles,2011,Yes,107,No,2011,No,New,0.02,0.02,2.14,No
+54818,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2012,Yes,11,No,2016,No,New,1,1,11,No
+54818,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2012,Yes,5,No,2017,No,New,1,1,5,No
+54818,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2012,Yes,2,Yes,2018,Yes,New,1,1,2,No
+56043,United States,South Korea,AGM-114 Hellfire-2,anti-tank/air-to-surface missile,Missiles,2013,No,100,Yes,2016,No,New,0.05,0.05,5,No
+56043,United States,South Korea,AGM-114 Hellfire-2,anti-tank/air-to-surface missile,Missiles,2013,No,188,Yes,2017,Yes,New,0.05,0.05,9.4,No
+55430,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2011,No,19,Yes,2013,Yes,New,0.3,0.3,5.7,No
+55836,France,South Korea,FLASH,anti-submarine sonar,Sensors,2013,No,8,Yes,2016,No,New,2,2,16,No
+56954,Israel,South Korea,Spike-NLOS,air-to-surface/surface-to-surface missile,Missiles,2013,No,14,Yes,2016,Yes,New,0.15,0.15,2.1,No
+56954,Israel,South Korea,Spike-NLOS,air-to-surface/surface-to-surface missile,Missiles,2013,No,46,No,2015,No,New,0.15,0.15,6.9,No
+57035,United States,South Korea,aircraft engine 3001-4500,aircraft engine,Engines,2013,Yes,5,Yes,2014,Yes,Second hand,1.1,0.44,2.2,No
+57082,Israel,South Korea,SandCat Spike-NLOS,surface-to-surface missile launcher,Artillery,2011,No,4,No,2013,No,New,0.4,0.4,1.6,No
+57140,United States,South Korea,AGM-65 Maverick,air-to-surface missile,Missiles,2014,No,50,Yes,2015,Yes,New,0.15,0.15,7.5,No
+57140,United States,South Korea,AGM-65 Maverick,air-to-surface missile,Missiles,2014,No,50,Yes,2016,Yes,New,0.15,0.15,7.5,No
+25817,Indonesia,South Korea,CN-235 -,transport aircraft,Aircraft,1997,No,2,No,2001,No,New,9,9,18,No
+25817,Indonesia,South Korea,CN-235 -,transport aircraft,Aircraft,1997,No,6,No,2002,No,New,9,9,54,No
+56249,United States,South Korea,GBU-39 SDB,guided glide bomb,Missiles,2018,Yes,271,Yes,2019,Yes,New,0.02,0.02,5.42,No
+56249,United States,South Korea,GBU-39 SDB,guided glide bomb,Missiles,2018,Yes,271,Yes,2020,Yes,New,0.02,0.02,5.42,No
+54356,United States,South Korea,AH-64E Apache,combat helicopter,Aircraft,2013,No,18,Yes,2016,No,New,15,15,270,Yes
+54356,United States,South Korea,AH-64E Apache,combat helicopter,Aircraft,2013,No,18,Yes,2017,No,New,15,15,270,Yes
+56111,United States,South Korea,P-8A Poseidon,anti-submarine aircraft,Aircraft,2018,No,6,,2024,,New,125,125,750,No
+28676,United States,South Korea,MIM-104 PAC-2,surface-to-air missile,Missiles,2008,No,32,Yes,2010,Yes,New,1,1,32,No
+28676,United States,South Korea,MIM-104 PAC-2,surface-to-air missile,Missiles,2008,No,32,Yes,2011,Yes,New,1,1,32,No
+62352,United Kingdom,South Korea,MT-30 (50000),gas turbine,Engines,2018,Yes,4,No,2023,No,New,12,12,48,No
+39326,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2006,No,48,Yes,2008,Yes,New,0.3,0.3,14.4,No
+53483,Austria,South Korea,Camcopter S-100,reconnaissance drone,Aircraft,2011,No,3,Yes,2012,Yes,New,0.2,0.2,0.6,No
+56250,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2013,Yes,40,Yes,2016,Yes,New,0.18,0.18,7.2,No
+56250,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2013,Yes,36,Yes,2017,Yes,New,0.18,0.18,6.48,No
+51740,United States,South Korea,JDAM,guided bomb,Missiles,2012,No,246,Yes,2013,Yes,New,0.02,0.02,4.92,No
+67343,Germany,South Korea,BR-710 (7600),turbofan,Engines,2023,No,,,,,New,2.5,2.5,,No
+67344,Israel,South Korea,EL/W-2085,airborne early-warning radar,Sensors,2025,No,,,,,New,35,35,,No
+39538,United States,South Korea,JDAM,guided bomb,Missiles,2003,No,14,Yes,2006,Yes,New,0.02,0.02,0.28,No
+58735,United States,South Korea,MaxxPro,armoured personnel carrier,Armoured vehicles,2010,Yes,10,Yes,2011,Yes,New,0.32,0.32,3.2,No
+56248,United States,South Korea,JDAM,guided bomb,Missiles,2013,No,210,Yes,2014,Yes,New,0.02,0.02,4.2,No
+62422,United States,South Korea,JDAM,guided bomb,Missiles,2017,No,290,Yes,2018,Yes,New,0.02,0.02,5.8,No
+34229,Germany,South Korea,Taurus,air-to-surface missile,Missiles,2013,No,28,Yes,2016,No,New,0.7,0.7,19.6,No
+34229,Germany,South Korea,Taurus,air-to-surface missile,Missiles,2013,No,149,Yes,2017,No,New,0.7,0.7,104.3,No
+62418,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2018,Yes,30,Yes,2024,,New,0.3,0.3,9,No
+54448,United States,South Korea,CBU-97,guided bomb,Missiles,2014,No,361,Yes,2016,No,New,0.15,0.15,54.15,No
+35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,12,Yes,2010,No,New,2.2,2.2,26.4,Yes
+35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,12,Yes,2009,No,New,2.2,2.2,26.4,Yes
+35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,10,Yes,2008,No,New,2.2,2.2,22,Yes
+35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,12,Yes,2011,No,New,2.2,2.2,26.4,Yes
+35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,11,Yes,2012,No,New,2.2,2.2,24.2,Yes
+30027,United States,South Korea,ATACMS Block-1A,surface-to-surface missile,Missiles,2001,No,111,Yes,2004,Yes,New,2,2,222,No
+64147,United Kingdom,South Korea,MT-30 (50000),gas turbine,Engines,2020,No,1,,2024,,New,12,12,12,No
+37306,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,1993,Yes,2,No,2000,No,New,1.2,1.2,2.4,Yes
+32716,United States,South Korea,K-1 chassis,tank chassis,Armoured vehicles,1989,No,18,No,2004,No,New,1.25,1.25,22.5,Yes
+32716,United States,South Korea,K-1 chassis,tank chassis,Armoured vehicles,1989,No,17,Yes,2005,No,New,1.25,1.25,21.25,Yes
+32716,United States,South Korea,K-1 chassis,tank chassis,Armoured vehicles,1989,No,10,Yes,2006,No,New,1.25,1.25,12.5,Yes
+37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10,Yes,2006,No,New,0.05,0.05,0.5,Yes
+37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10,Yes,2000,No,New,0.05,0.05,0.5,Yes
+37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10,Yes,2001,No,New,0.05,0.05,0.5,Yes
+37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10,Yes,2002,No,New,0.05,0.05,0.5,Yes
+37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10,Yes,2003,No,New,0.05,0.05,0.5,Yes
+37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10,Yes,2004,No,New,0.05,0.05,0.5,Yes
+37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10,Yes,2005,No,New,0.05,0.05,0.5,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2010,Yes,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2009,Yes,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2008,Yes,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2007,Yes,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2006,Yes,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2005,Yes,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2004,No,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2003,No,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2002,No,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2001,No,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2000,No,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2011,Yes,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12,Yes,2013,Yes,New,0.08,0.08,0.96,Yes
+62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,10,Yes,2014,Yes,New,0.08,0.08,0.8,Yes
+33320,Russia,South Korea,T-80U,tank,Armoured vehicles,2002,No,2,No,2005,No,New,4,4,8,No
+33320,Russia,South Korea,T-80U,tank,Armoured vehicles,2002,No,8,Yes,2006,No,New,4,4,32,No
+60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,8,Yes,2021,No,New,0.25,0.25,2,No
+60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,8,Yes,2020,No,New,0.25,0.25,2,No
+60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,6,Yes,2019,No,New,0.25,0.25,1.5,No
+60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,2,No,2017,No,New,0.25,0.25,0.5,No
+60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,8,Yes,2022,No,New,0.25,0.25,2,No
+57712,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2015,Yes,72,Yes,2018,Yes,New,0.18,0.18,12.96,No
+60870,Germany,South Korea,ship engine 8001-11000,ship engine,Engines,2013,Yes,4,No,2016,No,New,3,3,12,No
+57014,unknown supplier(s),South Korea,An-2,light transport aircraft,Aircraft,2003,Yes,3,Yes,2003,Yes,Second hand,1,0.4,1.2,No
+57014,unknown supplier(s),South Korea,An-2,light transport aircraft,Aircraft,2003,Yes,5,Yes,2004,Yes,Second hand,1,0.4,2,No
+57014,unknown supplier(s),South Korea,An-2,light transport aircraft,Aircraft,2003,Yes,2,Yes,2005,Yes,Second hand,1,0.4,0.8,No
+61546,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2023,No,,,,,New,55,55,,No
+33321,Russia,South Korea,BMP-3,infantry fighting vehicle,Armoured vehicles,2002,No,17,No,2005,No,New,1.5,1.5,25.5,No
+33321,Russia,South Korea,BMP-3,infantry fighting vehicle,Armoured vehicles,2002,No,20,Yes,2006,No,New,1.5,1.5,30,No
+33531,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2004,No,16,No,2006,No,New,0.18,0.18,2.88,No
+33531,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2004,No,89,Yes,2007,No,New,0.18,0.18,16.02,No
+33572,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2002,No,72,Yes,2005,Yes,New,0.6,0.6,43.2,No
+33572,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2002,No,75,Yes,2006,No,New,0.6,0.6,45,No
+33573,Russia,South Korea,Metis-M,anti-tank missile,Missiles,2002,No,500,Yes,2003,Yes,New,0.02,0.02,10,No
+33573,Russia,South Korea,Metis-M,anti-tank missile,Missiles,2002,No,500,Yes,2004,No,New,0.02,0.02,10,No
+33573,Russia,South Korea,Metis-M,anti-tank missile,Missiles,2002,No,500,Yes,2005,Yes,New,0.02,0.02,10,No
+33573,Russia,South Korea,Metis-M,anti-tank missile,Missiles,2002,No,500,Yes,2006,No,New,0.02,0.02,10,No
+33747,Russia,South Korea,Murena,landing craft,Ships,2002,No,1,No,2005,No,New,14,14,14,No
+33747,Russia,South Korea,Murena,landing craft,Ships,2002,No,2,No,2006,No,New,14,14,28,No
+34020,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,2001,Yes,18,Yes,2003,Yes,New,0.9,0.9,16.2,No
+34009,United States,South Korea,Tiger Eyes,aircraft electro-optical system,Sensors,2002,No,4,Yes,2005,Yes,New,3,3,12,No
+34009,United States,South Korea,Tiger Eyes,aircraft electro-optical system,Sensors,2002,No,14,Yes,2006,Yes,New,3,3,42,No
+34009,United States,South Korea,Tiger Eyes,aircraft electro-optical system,Sensors,2002,No,12,Yes,2007,Yes,New,3,3,36,No
+34009,United States,South Korea,Tiger Eyes,aircraft electro-optical system,Sensors,2002,No,10,Yes,2008,Yes,New,3,3,30,No
+34313,Germany,South Korea,Patriot SAMS,surface-to-air missile system,Air-defence systems,2007,Yes,3,No,2008,No,Second hand,47,18.8,56.4,No
+34313,Germany,South Korea,Patriot SAMS,surface-to-air missile system,Air-defence systems,2007,Yes,5,Yes,2009,No,Second hand,47,18.8,94,No
+37310,Germany,South Korea,DSQS-23,anti-submarine sonar,Sensors,1999,Yes,1,No,2003,No,New,5,5,5,No
+37310,Germany,South Korea,DSQS-23,anti-submarine sonar,Sensors,1999,Yes,1,No,2004,No,New,5,5,5,No
+37310,Germany,South Korea,DSQS-23,anti-submarine sonar,Sensors,1999,Yes,1,No,2005,Yes,New,5,5,5,No
+62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,2,Yes,2018,Yes,New,4,4,8,No
+62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,1,Yes,2019,Yes,New,4,4,4,No
+62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,1,Yes,2020,Yes,New,4,4,4,No
+62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,1,Yes,2021,Yes,New,4,4,4,No
+62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,1,Yes,2022,Yes,New,4,4,4,No
+33195,Russia,South Korea,IL-103,light aircraft,Aircraft,2002,No,3,Yes,2005,Yes,New,0.15,0.15,0.45,No
+33195,Russia,South Korea,IL-103,light aircraft,Aircraft,2002,No,20,Yes,2006,No,New,0.15,0.15,3,No
+35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,25,Yes,2007,Yes,New,0.14,0.14,3.5,No
+35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,25,Yes,2008,Yes,New,0.14,0.14,3.5,No
+35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,30,Yes,2009,Yes,New,0.14,0.14,4.2,No
+35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,25,Yes,2010,Yes,New,0.14,0.14,3.5,No
+35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,25,Yes,2011,Yes,New,0.14,0.14,3.5,No
+64180,United States,South Korea,APS-153,maritime patrol aircraft radar,Sensors,2020,Yes,1,Yes,2025,Yes,New,2,2,2,No
+56044,United States,South Korea,Stinger,portable surface-to-air missile,Missiles,2015,No,30,Yes,2016,No,New,0.08,0.08,2.4,No
+56044,United States,South Korea,Stinger,portable surface-to-air missile,Missiles,2015,No,33,Yes,2017,No,New,0.08,0.08,2.64,No
+64179,United States,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,2020,Yes,,,,,New,0.5,0.5,,No
+34824,United States,South Korea,CH-47D Chinook,transport helicopter,Aircraft,2013,Yes,14,No,2014,No,Second hand,18,7.2,100.8,No
+24398,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,1994,Yes,12,Yes,2000,Yes,New,0.9,0.9,10.8,No
+24398,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,1994,Yes,11,Yes,2002,Yes,New,0.9,0.9,9.9,No
+24398,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,1994,Yes,13,Yes,2004,Yes,New,0.9,0.9,11.7,No
+24398,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,1994,Yes,5,Yes,2001,No,New,0.9,0.9,4.5,No
+39626,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2008,Yes,100,Yes,2010,Yes,New,0.18,0.18,18,No
+39626,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2008,Yes,2,No,2011,No,New,0.18,0.18,0.36,No
+54450,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2009,Yes,10,Yes,2010,No,New,1,1,10,No
+54450,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2009,Yes,10,Yes,2011,Yes,New,1,1,10,No
+54450,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2009,Yes,10,Yes,2012,Yes,New,1,1,10,No
+54450,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2009,Yes,10,Yes,2013,Yes,New,1,1,10,No
+57623,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2013,No,15,Yes,2015,No,New,1,1,15,No
+57623,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2013,No,20,Yes,2016,No,New,1,1,20,No
+57623,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2013,No,15,Yes,2017,No,New,1,1,15,No
+63959,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2023,Yes,,,,,New,0.18,0.18,,No
+56155,United States,South Korea,MIM-104 PAC-2,surface-to-air missile,Missiles,2014,No,50,Yes,2016,Yes,New,1,1,50,No
+56155,United States,South Korea,MIM-104 PAC-2,surface-to-air missile,Missiles,2014,No,62,Yes,2017,Yes,New,1,1,62,No
+51244,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2008,No,59,Yes,2011,No,New,1,1,59,No
+52216,United Kingdom,South Korea,AW-159 Wildcat ASW -,anti-submarine helicopter,Aircraft,2013,No,8,No,2016,No,New,14,14,112,No
+61053,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,2017,Yes,6,No,2021,No,New,1.2,1.2,7.2,No
+61053,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,2017,Yes,8,Yes,2023,No,New,1.2,1.2,9.6,No
+53155,Israel,South Korea,Spike-NLOS,air-to-surface/surface-to-surface missile,Missiles,2011,No,67,No,2013,No,New,0.15,0.15,10.05,No
+60308,Germany,South Korea,Taurus,air-to-surface missile,Missiles,2018,No,10,No,2019,No,New,0.7,0.7,7,No
+60308,Germany,South Korea,Taurus,air-to-surface missile,Missiles,2018,No,80,No,2020,No,New,0.7,0.7,56,No
+35304,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2008,No,6,No,2010,No,New,70,70,420,Yes
+35304,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2008,No,11,No,2011,No,New,70,70,770,Yes
+35304,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2008,No,4,No,2012,No,New,70,70,280,Yes
+39327,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,2003,No,16,Yes,2006,Yes,New,10,10,160,Yes
+39327,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,2003,No,17,Yes,2007,No,New,10,10,170,Yes
+39327,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,2003,No,17,Yes,2008,No,New,10,10,170,Yes
+39327,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,2003,No,16,Yes,2009,No,New,10,10,160,Yes
+20259,United States,South Korea,F-16C Block-50,fighter/ground-attack aircraft,Aircraft,1991,No,18,Yes,2000,No,New,31,31,558,Yes
+20259,United States,South Korea,F-16C Block-50,fighter/ground-attack aircraft,Aircraft,1991,No,4,Yes,2001,No,New,31,31,124,Yes
+39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,5,Yes,2006,No,New,1,1,5,Yes
+39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,20,Yes,2007,No,New,1,1,20,Yes
+39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,20,Yes,2008,No,New,1,1,20,Yes
+39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,20,Yes,2009,Yes,New,1,1,20,Yes
+39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,10,Yes,2010,Yes,New,1,1,10,Yes
+31284,Germany,South Korea,Type-214,submarine,Ships,2000,No,1,No,2007,No,New,275,275,275,Yes
+31284,Germany,South Korea,Type-214,submarine,Ships,2000,No,1,No,2008,No,New,275,275,275,Yes
+31284,Germany,South Korea,Type-214,submarine,Ships,2000,No,1,No,2009,No,New,275,275,275,Yes
+30638,United States,South Korea,B-737 AEW,airborne early-warning aircraft,Aircraft,2006,No,2,No,2011,No,New,250,250,500,Yes
+30638,United States,South Korea,B-737 AEW,airborne early-warning aircraft,Aircraft,2006,No,2,No,2012,No,New,250,250,500,Yes
+58137,France,South Korea,Vampyr,air-search system,Sensors,2005,Yes,1,No,2008,No,New,2,2,2,No
+58137,France,South Korea,Vampyr,air-search system,Sensors,2005,Yes,1,No,2010,No,New,2,2,2,No
+58137,France,South Korea,Vampyr,air-search system,Sensors,2005,Yes,1,No,2012,No,New,2,2,2,No
+58138,France,South Korea,Vampyr,air-search system,Sensors,2003,Yes,1,No,2007,No,New,2,2,2,No
+62534,United States,South Korea,GMLRS,guided rocket,Missiles,2018,No,500,Yes,2020,No,New,0.08,0.08,40,No
+62534,United States,South Korea,GMLRS,guided rocket,Missiles,2018,No,500,Yes,2022,Yes,New,0.08,0.08,40,No
+64456,United States,South Korea,MIM-104 PAC-3,anti-ballistic missile missile,Missiles,2022,Yes,,,,,New,0.8,0.8,,No
+51217,United States,South Korea,SM-6 Block-1,anti-ballistic missile missile,Missiles,2023,Yes,,,,,New,0,0,,No
+53147,France,South Korea,Falcon-2000,transport aircraft,Aircraft,2021,No,,,,,New,17.25,17.25,,No
+25432,United Kingdom,South Korea,Super Lynx ASW -,anti-submarine helicopter,Aircraft,1997,No,7,No,2000,No,New,13.5,13.5,94.5,No
+25432,United Kingdom,South Korea,Super Lynx ASW -,anti-submarine helicopter,Aircraft,1997,No,3,Yes,2001,No,New,13.5,13.5,40.5,No
+53901,United States,South Korea,Phalanx,naval gun,Naval weapons,2014,No,2,No,2018,No,New,7,7,14,No
+53901,United States,South Korea,Phalanx,naval gun,Naval weapons,2014,No,3,No,2021,No,New,7,7,21,No
+53901,United States,South Korea,Phalanx,naval gun,Naval weapons,2014,No,4,No,2023,No,New,7,7,28,No
+69126,Germany,South Korea,BR-710 (7600),turbofan,Engines,2025,,,,,,New,2.5,2.5,,No
+25661,France,South Korea,Mistral SAM,portable surface-to-air missile,Missiles,1997,Yes,3,Yes,2000,Yes,New,0.09,0.09,0.27,No
+26477,United States,South Korea,SPS-49,air-search radar,Sensors,1999,Yes,1,No,2003,No,New,5,5,5,No
+26477,United States,South Korea,SPS-49,air-search radar,Sensors,1999,Yes,1,No,2004,No,New,5,5,5,No
+26477,United States,South Korea,SPS-49,air-search radar,Sensors,1999,Yes,1,No,2005,Yes,New,5,5,5,No
+26481,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,1999,No,1,No,2003,No,New,10,10,10,No
+26481,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,1999,No,1,No,2004,No,New,10,10,10,No
+26481,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,1999,No,1,No,2005,Yes,New,10,10,10,No
+27106,United States,South Korea,F-110 (13500),turbofan,Engines,2001,Yes,2,Yes,2005,Yes,New,3.25,3.25,6.5,Yes
+27106,United States,South Korea,F-110 (13500),turbofan,Engines,2001,Yes,2,Yes,2006,Yes,New,3.25,3.25,6.5,Yes
+27106,United States,South Korea,F-110 (13500),turbofan,Engines,2001,Yes,2,Yes,2007,Yes,New,3.25,3.25,6.5,Yes
+27106,United States,South Korea,F-110 (13500),turbofan,Engines,2001,Yes,2,Yes,2008,Yes,New,3.25,3.25,6.5,Yes
+27314,United States,South Korea,TOW,anti-tank missile,Missiles,2000,No,135,Yes,2001,Yes,New,0.01,0.01,1.35,No
+27314,United States,South Korea,TOW,anti-tank missile,Missiles,2000,No,135,Yes,2002,Yes,New,0.01,0.01,1.35,No
+27430,United Kingdom,South Korea,Sea Skua,anti-ship missile,Missiles,1997,Yes,50,Yes,2000,Yes,New,0.3,0.3,15,No
+28593,United States,South Korea,AIM-120A AMRAAM,long-range air-to-air missile,Missiles,2000,Yes,100,No,2000,No,New,0.4,0.4,40,No
+29240,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2000,No,14,Yes,2003,No,New,0.3,0.3,4.2,No
+29240,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2000,No,64,No,2004,No,New,0.3,0.3,19.2,No
+29240,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2000,No,32,No,2005,No,New,0.3,0.3,9.6,No
+29704,Russia,South Korea,Ka-32,transport helicopter,Aircraft,1996,Yes,4,Yes,2000,Yes,New,7.25,7.25,29,No
+29749,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2001,No,24,Yes,2004,Yes,New,0.14,0.14,3.36,No
+29749,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2001,No,40,Yes,2005,No,New,0.14,0.14,5.6,No
+29956,Germany,South Korea,SUT,anti-ship/anti-submarine torpedo,Missiles,1987,Yes,28,Yes,2000,Yes,New,1.1,1.1,30.8,Yes
+29956,Germany,South Korea,SUT,anti-ship/anti-submarine torpedo,Missiles,1987,Yes,27,Yes,2001,Yes,New,1.1,1.1,29.7,Yes
+30054,United States,South Korea,M-270 MLRS,multiple rocket launcher,Artillery,2002,No,4,Yes,2002,No,New,2.2,2.2,8.8,No
+30054,United States,South Korea,M-270 MLRS,multiple rocket launcher,Artillery,2002,No,17,Yes,2003,No,New,2.2,2.2,37.4,No
+30054,United States,South Korea,M-270 MLRS,multiple rocket launcher,Artillery,2002,No,8,Yes,2004,No,New,2.2,2.2,17.6,No
+31213,United States,South Korea,Shadow-400,reconnaissance drone,Aircraft,2000,No,2,Yes,2001,Yes,New,0.15,0.15,0.3,No
+31213,United States,South Korea,Shadow-400,reconnaissance drone,Aircraft,2000,No,2,Yes,2002,Yes,New,0.15,0.15,0.3,No
+31780,Russia,South Korea,Ka-32,transport helicopter,Aircraft,2002,No,3,Yes,2004,No,New,7.25,7.25,21.75,No
+31780,Russia,South Korea,Ka-32,transport helicopter,Aircraft,2002,No,4,Yes,2005,No,New,7.25,7.25,29,No
+32123,United States,South Korea,APG-67,combat aircraft radar,Sensors,2006,Yes,11,Yes,2011,No,New,2.5,2.5,27.5,No
+32123,United States,South Korea,APG-67,combat aircraft radar,Sensors,2006,Yes,11,Yes,2012,No,New,2.5,2.5,27.5,No
+32258,United States,South Korea,SPY-1D,air-search radar,Sensors,2002,Yes,1,No,2008,No,New,22,22,22,No
+32258,United States,South Korea,SPY-1D,air-search radar,Sensors,2002,Yes,1,No,2010,No,New,22,22,22,No
+32258,United States,South Korea,SPY-1D,air-search radar,Sensors,2002,Yes,1,No,2012,No,New,22,22,22,No
+35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25,Yes,2000,Yes,New,0.35,0.35,8.75,No
+35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25,Yes,2001,Yes,New,0.35,0.35,8.75,No
+35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25,Yes,2002,Yes,New,0.35,0.35,8.75,No
+35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25,Yes,2003,Yes,New,0.35,0.35,8.75,No
+35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25,Yes,2004,Yes,New,0.35,0.35,8.75,No
+35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25,Yes,2005,Yes,New,0.35,0.35,8.75,No
+35440,France,South Korea,AS-565,helicopter,Aircraft,2002,Yes,2,No,2003,No,New,3.25,3.25,6.5,No
+35440,France,South Korea,AS-565,helicopter,Aircraft,2002,Yes,2,No,2005,No,New,3.25,3.25,6.5,No
+35440,France,South Korea,AS-565,helicopter,Aircraft,2002,Yes,1,No,2006,No,New,3.25,3.25,3.25,No
+60319,Canada,South Korea,Global Express -,transport aircraft,Aircraft,2023,No,,,,,New,21,21,,No
+67511,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2024,Yes,,,,,New,0.18,0.18,,No
+63186,Germany,South Korea,IRIS-T,long-range air-to-air missile,Missiles,2020,Yes,,,,,New,0.2,0.2,,No
+68233,Canada,South Korea,Global Express -,transport aircraft,Aircraft,2025,Yes,,,,,New,21,21,,Yes
+68078,Poland,South Korea,Warmate,one-way attack drone,Missiles,2024,,190,Yes,2025,Yes,New,0.01,0.01,1.9,No
+62762,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2019,No,30,Yes,2021,Yes,New,0.6,0.6,18,No
+62762,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2019,No,30,Yes,2022,Yes,New,0.6,0.6,18,No
+59372,United States,South Korea,Bell-505 Jet Ranger X,light helicopter,Aircraft,2022,No,3,Yes,2023,No,New,0.9,0.9,2.7,No
+59372,United States,South Korea,Bell-505 Jet Ranger X,light helicopter,Aircraft,2022,No,19,Yes,2024,,New,0.9,0.9,17.1,No
+59372,United States,South Korea,Bell-505 Jet Ranger X,light helicopter,Aircraft,2022,No,18,Yes,2025,,New,0.9,0.9,16.2,No
+60791,United States,South Korea,MIM-104 PAC-3 MSE,anti-ballistic missile missile,Missiles,2019,Yes,64,Yes,2020,No,New,1.5,1.5,96,No
+56156,United States,South Korea,MIM-104 PAC-3 MSE,anti-ballistic missile missile,Missiles,2015,No,20,Yes,2017,Yes,New,1.5,1.5,30,No
+56156,United States,South Korea,MIM-104 PAC-3 MSE,anti-ballistic missile missile,Missiles,2015,No,64,Yes,2018,No,New,1.5,1.5,96,No
+56156,United States,South Korea,MIM-104 PAC-3 MSE,anti-ballistic missile missile,Missiles,2015,No,52,Yes,2019,No,New,1.5,1.5,78,No
+67073,France,South Korea,Mistral SAM,portable surface-to-air missile,Missiles,2023,No,,,,,New,0.09,0.09,,No
+64400,United States,South Korea,AGM-114 Hellfire-2,anti-tank/air-to-surface missile,Missiles,2023,Yes,,,,,New,0.05,0.05,,No
+62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25,Yes,2004,Yes,New,0.08,0.08,2,Yes
+62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25,Yes,2005,Yes,New,0.08,0.08,2,Yes
+62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25,Yes,2006,No,New,0.08,0.08,2,Yes
+62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,26,Yes,2007,No,New,0.08,0.08,2.08,Yes
+62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25,Yes,2008,No,New,0.08,0.08,2,Yes
+62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25,Yes,2009,No,New,0.08,0.08,2,Yes
+62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25,Yes,2010,No,New,0.08,0.08,2,Yes
+22039,Italy,South Korea,Compact 127mm/54,naval gun,Naval weapons,1992,No,1,No,2000,No,New,5.25,5.25,5.25,No
+22896,United States,South Korea,SPS-49,air-search radar,Sensors,1994,No,1,No,2000,No,New,5,5,5,No
+23133,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,1995,No,2,No,2000,No,New,10,10,20,No
+24855,Israel,South Korea,Popeye,air-to-surface missile,Missiles,1997,Yes,100,Yes,2002,Yes,New,0.9,0.9,90,No
+57392,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,2002,No,1,No,2008,No,New,20,20,20,No
+57392,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,2002,No,1,No,2010,No,New,20,20,20,No
+57392,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,2002,No,1,No,2012,No,New,20,20,20,No
+57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1,No,2003,No,New,20,20,20,No
+57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1,No,2004,No,New,20,20,20,No
+57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1,No,2005,No,New,20,20,20,No
+57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1,No,2006,No,New,20,20,20,No
+57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1,No,2007,No,New,20,20,20,No
+57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1,No,2008,No,New,20,20,20,No
+55892,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2009,Yes,2,No,2013,No,New,7,7,14,No
+55892,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2009,Yes,2,No,2014,No,New,7,7,14,No
+55892,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2009,Yes,4,No,2015,No,New,7,7,28,No
+55892,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2009,Yes,4,No,2016,No,New,7,7,28,No
+57872,France,South Korea,EC-155,helicopter,Aircraft,2022,No,2,No,2024,Yes,New,3.75,3.75,7.5,Yes
+67587,Austria,South Korea,Camcopter S-300,reconnaissance drone,Aircraft,2024,,,,,,New,0,0,,Yes
+35237,United States,South Korea,APG-83 SABR,combat aircraft radar,Sensors,2015,Yes,15,Yes,2021,Yes,New,2.5,2.5,37.5,No
+35237,United States,South Korea,APG-83 SABR,combat aircraft radar,Sensors,2015,Yes,35,Yes,2022,No,New,2.5,2.5,87.5,No
+35237,United States,South Korea,APG-83 SABR,combat aircraft radar,Sensors,2015,Yes,35,Yes,2023,No,New,2.5,2.5,87.5,No
+35237,United States,South Korea,APG-83 SABR,combat aircraft radar,Sensors,2015,Yes,35,Yes,2024,,New,2.5,2.5,87.5,No
+35237,United States,South Korea,APG-83 SABR,combat aircraft radar,Sensors,2015,Yes,14,Yes,2025,,New,2.5,2.5,35,No
+59066,United States,South Korea,aircraft engine 4501-6000,aircraft engine,Engines,2022,Yes,,,,,New,1.5,1.5,,No
+39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,50,Yes,2009,Yes,New,0.3,0.3,15,No
+39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,24,Yes,2011,No,New,0.3,0.3,7.2,No
+39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,56,No,2012,No,New,0.3,0.3,16.8,No
+39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,30,No,2013,No,New,0.3,0.3,9,No
+39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,50,Yes,2010,Yes,New,0.3,0.3,15,No
+25431,Israel,South Korea,Harpy,loitering munition,Missiles,1997,No,48,No,2000,No,New,0.4,0.4,19.2,No
+34065,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,2003,No,2,No,2007,No,New,10,10,20,No
+34065,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,2003,No,1,No,2008,No,New,10,10,10,No
+34065,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,2003,No,1,No,2010,No,New,10,10,10,No
+34065,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,2003,No,1,No,2012,No,New,10,10,10,No
+61869,Israel,South Korea,M-2248,multi-function radar,Sensors,2015,Yes,1,No,2021,No,New,30,30,30,No
+34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,7,No,2011,No,New,2.5,2.5,17.5,Yes
+34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,1,No,2012,No,New,2.5,2.5,2.5,Yes
+34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,3,No,2013,No,New,2.5,2.5,7.5,Yes
+34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,1,No,2008,No,New,2.5,2.5,2.5,Yes
+34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,1,No,2018,No,New,2.5,2.5,2.5,Yes
+34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,5,No,2014,No,New,2.5,2.5,12.5,Yes
+50282,United States,South Korea,AGM-65 Maverick,air-to-surface missile,Missiles,2009,No,35,Yes,2011,Yes,New,0.15,0.15,5.25,No

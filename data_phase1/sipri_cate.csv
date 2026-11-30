@@ -1,0 +1,512 @@
+﻿,SIPRI AT Database ID,Supplier,Recipient,Designation,Description,Armament category,Order date,Order date is estimate,Deliveries in the Year Range,Deliveries in the Year Range is estimate,Delivery year,Delivery year is estimate,Status,SIPRI estimate,TIV deal unit,TIV delivery values,Local production,무기체계_코드,무기체계_대분류
+0,58343,Israel,South Korea,Heron UAV,reconnaissance drone,Aircraft,2015,Yes,3.0,Yes,2016.0,No,New,3.0,3.0,9.0,No,W05,항공무기체계
+1,63036,United States,South Korea,AIM-120D AMRAAM,long-range air-to-air missile,Missiles,2019,Yes,30.0,Yes,2021.0,Yes,New,0.8,0.8,24.0,No,W06,화력무기체계
+2,63036,United States,South Korea,AIM-120D AMRAAM,long-range air-to-air missile,Missiles,2019,Yes,30.0,Yes,2022.0,Yes,New,0.8,0.8,24.0,No,W06,화력무기체계
+3,59906,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2020,Yes,12.0,Yes,2021.0,Yes,New,1.0,1.0,12.0,No,W06,화력무기체계
+4,59906,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2020,Yes,7.0,Yes,2022.0,Yes,New,1.0,1.0,7.0,No,W06,화력무기체계
+5,35806,United States,South Korea,AGM-65 Maverick,air-to-surface missile,Missiles,2002,Yes,3.0,Yes,2003.0,Yes,New,0.15,0.15,0.45,No,W06,화력무기체계
+6,37308,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,1999,Yes,2.0,No,2003.0,No,New,7.0,7.0,14.0,No,W04,함정무기체계
+7,37308,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,1999,Yes,2.0,No,2004.0,No,New,7.0,7.0,14.0,No,W04,함정무기체계
+8,37308,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,1999,Yes,2.0,No,2005.0,No,New,7.0,7.0,14.0,No,W04,함정무기체계
+9,37305,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,1993,Yes,2.0,No,2000.0,No,New,7.0,7.0,14.0,No,W04,함정무기체계
+10,37311,Germany,South Korea,DSQS-21,anti-submarine sonar,Sensors,1993,Yes,1.0,No,2000.0,No,New,5.0,5.0,5.0,No,W02,감시ㆍ정찰무기체계
+11,37309,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,1999,Yes,2.0,No,2003.0,No,New,1.2,1.2,2.4,No,W04,함정무기체계
+12,37309,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,1999,Yes,2.0,No,2004.0,No,New,1.2,1.2,2.4,No,W04,함정무기체계
+13,37309,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,1999,Yes,2.0,No,2005.0,Yes,New,1.2,1.2,2.4,No,W04,함정무기체계
+14,37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,5.0,Yes,2000.0,No,New,0.35,0.35,1.75,No,W05,항공무기체계
+15,37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,20.0,Yes,2001.0,No,New,0.35,0.35,7.0,No,W05,항공무기체계
+16,37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,20.0,Yes,2002.0,No,New,0.35,0.35,7.0,No,W05,항공무기체계
+17,37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,20.0,Yes,2003.0,No,New,0.35,0.35,7.0,No,W05,항공무기체계
+18,37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,15.0,Yes,2004.0,No,New,0.35,0.35,5.25,No,W05,항공무기체계
+19,37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,10.0,Yes,2005.0,No,New,0.35,0.35,3.5,No,W05,항공무기체계
+20,37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,10.0,Yes,2006.0,No,New,0.35,0.35,3.5,No,W05,항공무기체계
+21,37331,Canada,South Korea,aircraft engine 500-1000,aircraft engine,Engines,1995,Yes,5.0,Yes,2007.0,No,New,0.35,0.35,1.75,No,W05,항공무기체계
+22,37978,United States,South Korea,AQS-13F,anti-submarine sonar,Sensors,1997,No,7.0,No,2000.0,No,New,1.5,1.5,10.5,No,W02,감시ㆍ정찰무기체계
+23,37978,United States,South Korea,AQS-13F,anti-submarine sonar,Sensors,1997,No,3.0,Yes,2001.0,No,New,1.5,1.5,4.5,No,W02,감시ㆍ정찰무기체계
+24,38057,United States,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,1997,No,4.0,No,2001.0,No,New,0.5,0.5,2.0,No,W05,항공무기체계
+25,38057,United States,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,1997,No,12.0,No,2002.0,No,New,0.5,0.5,6.0,No,W05,항공무기체계
+26,38420,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2006,No,30.0,No,2007.0,Yes,New,0.14,0.14,4.2,No,W07,방호무기체계
+27,39032,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2006,No,18.0,Yes,2007.0,No,New,1.0,1.0,18.0,No,W06,화력무기체계
+28,39032,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2006,No,8.0,Yes,2008.0,Yes,New,1.0,1.0,8.0,No,W06,화력무기체계
+29,52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,6.0,Yes,2018.0,No,New,55.0,55.0,330.0,No,W05,항공무기체계
+30,52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,10.0,Yes,2019.0,No,New,55.0,55.0,550.0,No,W05,항공무기체계
+31,52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,10.0,Yes,2020.0,No,New,55.0,55.0,550.0,No,W05,항공무기체계
+32,52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,10.0,Yes,2021.0,No,New,55.0,55.0,550.0,No,W05,항공무기체계
+33,52544,United States,South Korea,F-35A Lightning-2,fighter/ground-attack aircraft,Aircraft,2014,No,4.0,Yes,2022.0,No,New,55.0,55.0,220.0,No,W05,항공무기체계
+34,32134,France,South Korea,A-330 MRTT -,tanker/transport aircraft,Aircraft,2016,No,4.0,No,2019.0,No,New,98.0,98.0,392.0,No,W05,항공무기체계
+35,29999,United States,South Korea,P-3CUP Orion,anti-submarine aircraft,Aircraft,2005,No,8.0,No,2010.0,No,New,75.0,75.0,600.0,No,W05,항공무기체계
+36,54422,France,South Korea,Falcon-2000,transport aircraft,Aircraft,2011,Yes,2.0,Yes,2017.0,No,New,17.25,17.25,34.5,No,W05,항공무기체계
+37,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,40.0,Yes,2000.0,Yes,New,3.5,3.5,140.0,Yes,W03,기동무기체계
+38,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50.0,Yes,2001.0,No,New,3.5,3.5,175.0,Yes,W03,기동무기체계
+39,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50.0,Yes,2002.0,No,New,3.5,3.5,175.0,Yes,W03,기동무기체계
+40,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50.0,Yes,2003.0,No,New,3.5,3.5,175.0,Yes,W03,기동무기체계
+41,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50.0,Yes,2004.0,No,New,3.5,3.5,175.0,Yes,W03,기동무기체계
+42,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50.0,Yes,2005.0,No,New,3.5,3.5,175.0,Yes,W03,기동무기체계
+43,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50.0,Yes,2006.0,No,New,3.5,3.5,175.0,Yes,W03,기동무기체계
+44,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,50.0,Yes,2007.0,No,New,3.5,3.5,175.0,Yes,W03,기동무기체계
+45,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,44.0,Yes,2008.0,No,New,3.5,3.5,154.0,Yes,W03,기동무기체계
+46,24108,United States,South Korea,K-1A1 -,tank,Armoured vehicles,1994,Yes,40.0,Yes,2009.0,No,New,3.5,3.5,140.0,Yes,W03,기동무기체계
+47,40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1.0,No,2014.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+48,40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1.0,No,2016.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+49,40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1.0,No,2017.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+50,40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1.0,No,2018.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+51,40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1.0,No,2019.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+52,40165,Germany,South Korea,Type-214,submarine,Ships,2008,No,1.0,No,2020.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+53,56247,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2014,Yes,11.0,Yes,2016.0,No,New,0.6,0.6,6.6,No,W06,화력무기체계
+54,56247,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2014,Yes,79.0,Yes,2017.0,Yes,New,0.6,0.6,47.4,No,W06,화력무기체계
+55,56247,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2014,Yes,184.0,Yes,2018.0,No,New,0.6,0.6,110.4,No,W06,화력무기체계
+56,50819,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2009,No,8.0,Yes,2013.0,No,New,2.0,2.0,16.0,No,W02,감시ㆍ정찰무기체계
+57,50819,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2009,No,12.0,Yes,2014.0,No,New,2.0,2.0,24.0,No,W02,감시ㆍ정찰무기체계
+58,50819,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2009,No,20.0,Yes,2015.0,Yes,New,2.0,2.0,40.0,No,W02,감시ㆍ정찰무기체계
+59,50819,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2009,No,20.0,Yes,2016.0,Yes,New,2.0,2.0,40.0,No,W02,감시ㆍ정찰무기체계
+60,58873,United Kingdom,South Korea,Trent-700 (31000),turbofan,Engines,2016,No,8.0,No,2019.0,No,New,6.0,6.0,48.0,No,W05,항공무기체계
+61,54362,United States,South Korea,F-404 (8000),turbofan,Engines,2013,No,8.0,Yes,2013.0,No,New,2.2,2.2,17.6,Yes,W05,항공무기체계
+62,54362,United States,South Korea,F-404 (8000),turbofan,Engines,2013,No,12.0,Yes,2014.0,No,New,2.2,2.2,26.4,Yes,W05,항공무기체계
+63,54362,United States,South Korea,F-404 (8000),turbofan,Engines,2013,No,20.0,Yes,2015.0,No,New,2.2,2.2,44.0,Yes,W05,항공무기체계
+64,54362,United States,South Korea,F-404 (8000),turbofan,Engines,2013,No,20.0,Yes,2016.0,No,New,2.2,2.2,44.0,Yes,W05,항공무기체계
+65,34444,United States,South Korea,C-130J Hercules,transport aircraft,Aircraft,2010,No,4.0,No,2014.0,No,New,40.0,40.0,160.0,No,W05,항공무기체계
+66,53156,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2011,No,4.0,Yes,2013.0,Yes,New,4.0,4.0,16.0,Yes,W02,감시ㆍ정찰무기체계
+67,53156,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2011,No,5.0,Yes,2014.0,Yes,New,4.0,4.0,20.0,Yes,W02,감시ㆍ정찰무기체계
+68,53156,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2011,No,5.0,Yes,2015.0,Yes,New,4.0,4.0,20.0,Yes,W02,감시ㆍ정찰무기체계
+69,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,35.0,Yes,2000.0,No,New,0.16,0.16,5.6,No,W03,기동무기체계
+70,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,35.0,Yes,2001.0,No,New,0.16,0.16,5.6,No,W03,기동무기체계
+71,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,35.0,Yes,2002.0,No,New,0.16,0.16,5.6,No,W03,기동무기체계
+72,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,35.0,Yes,2003.0,No,New,0.16,0.16,5.6,No,W03,기동무기체계
+73,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,40.0,Yes,2004.0,No,New,0.16,0.16,6.4,No,W03,기동무기체계
+74,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,50.0,Yes,2005.0,No,New,0.16,0.16,8.0,No,W03,기동무기체계
+75,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,50.0,Yes,2006.0,No,New,0.16,0.16,8.0,No,W03,기동무기체계
+76,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,55.0,Yes,2007.0,No,New,0.16,0.16,8.8,No,W03,기동무기체계
+77,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,60.0,Yes,2008.0,No,New,0.16,0.16,9.6,No,W03,기동무기체계
+78,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2009.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+79,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2010.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+80,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2011.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+81,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2012.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+82,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2013.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+83,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2014.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+84,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2015.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+85,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2016.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+86,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2017.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+87,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2018.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+88,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2019.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+89,37834,Germany,South Korea,vehicle engine 801-1100,vehicle engine,Engines,1998,Yes,75.0,Yes,2020.0,No,New,0.16,0.16,12.0,No,W03,기동무기체계
+90,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,44.0,Yes,2008.0,No,New,0.3,0.3,13.2,Yes,W03,기동무기체계
+91,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,40.0,Yes,2009.0,No,New,0.3,0.3,12.0,Yes,W03,기동무기체계
+92,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,50.0,Yes,2007.0,No,New,0.3,0.3,15.0,Yes,W03,기동무기체계
+93,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,67.0,Yes,2005.0,No,New,0.3,0.3,20.1,Yes,W03,기동무기체계
+94,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,60.0,Yes,2006.0,No,New,0.3,0.3,18.0,Yes,W03,기동무기체계
+95,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,68.0,Yes,2004.0,No,New,0.3,0.3,20.4,Yes,W03,기동무기체계
+96,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,50.0,Yes,2002.0,No,New,0.3,0.3,15.0,Yes,W03,기동무기체계
+97,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,50.0,Yes,2003.0,No,New,0.3,0.3,15.0,Yes,W03,기동무기체계
+98,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,50.0,Yes,2001.0,No,New,0.3,0.3,15.0,Yes,W03,기동무기체계
+99,34919,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,1981,Yes,40.0,Yes,2000.0,Yes,New,0.3,0.3,12.0,Yes,W03,기동무기체계
+100,52387,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,2012,No,40.0,Yes,2014.0,No,New,0.3,0.3,12.0,No,W03,기동무기체계
+101,52387,Germany,South Korea,vehicle engine 1101-1500,vehicle engine,Engines,2012,No,60.0,Yes,2015.0,No,New,0.3,0.3,18.0,No,W03,기동무기체계
+102,8546,France,South Korea,ship engine 8001-11000,ship engine,Engines,2002,Yes,4.0,No,2007.0,No,New,3.0,3.0,12.0,Yes,W04,함정무기체계
+103,60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,2.0,No,2017.0,No,New,1.5,1.5,3.0,No,W04,함정무기체계
+104,60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,6.0,Yes,2019.0,No,New,1.5,1.5,9.0,No,W04,함정무기체계
+105,60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,8.0,Yes,2020.0,No,New,1.5,1.5,12.0,No,W04,함정무기체계
+106,60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,8.0,Yes,2021.0,No,New,1.5,1.5,12.0,No,W04,함정무기체계
+107,60569,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2015,Yes,8.0,Yes,2022.0,No,New,1.5,1.5,12.0,No,W04,함정무기체계
+108,62901,United States,South Korea,Phalanx,naval gun,Naval weapons,2015,Yes,2.0,No,2021.0,No,New,7.0,7.0,14.0,No,W06,화력무기체계
+109,62903,France,South Korea,ship engine 6001-8000,ship engine,Engines,2015,Yes,4.0,No,2021.0,No,New,2.5,2.5,10.0,No,W04,함정무기체계
+110,60939,United Kingdom,South Korea,MT-30 (50000),gas turbine,Engines,2017,No,3.0,No,2021.0,No,New,12.0,12.0,36.0,No,W04,함정무기체계
+111,62925,United States,South Korea,Mk-54 LWT,anti-submarine torpedo,Missiles,2020,No,16.0,Yes,2022.0,Yes,New,0.5,0.5,8.0,No,W06,화력무기체계
+112,62925,United States,South Korea,Mk-54 LWT,anti-submarine torpedo,Missiles,2020,No,15.0,Yes,2023.0,Yes,New,0.5,0.5,7.5,No,W06,화력무기체계
+113,61054,United States,South Korea,Mk-45-4 127mm,naval gun,Naval weapons,2012,Yes,1.0,No,2018.0,No,New,7.5,7.5,7.5,No,W06,화력무기체계
+114,61055,United States,South Korea,Mk-45-4 127mm,naval gun,Naval weapons,2017,Yes,3.0,No,2021.0,No,New,7.5,7.5,22.5,No,W06,화력무기체계
+115,61055,United States,South Korea,Mk-45-4 127mm,naval gun,Naval weapons,2017,Yes,4.0,No,2023.0,No,New,7.5,7.5,30.0,No,W06,화력무기체계
+116,61052,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,2012,Yes,2.0,No,2018.0,No,New,1.2,1.2,2.4,No,W04,함정무기체계
+117,55108,United Kingdom,South Korea,MT-30 (50000),gas turbine,Engines,2012,No,1.0,No,2018.0,No,New,12.0,12.0,12.0,No,W04,함정무기체계
+118,58236,United States,South Korea,Patriot-3 SAMS,surface-to-air missile system,Air-defence systems,2015,Yes,1.0,Yes,2017.0,Yes,New,55.0,55.0,55.0,No,W07,방호무기체계
+119,58236,United States,South Korea,Patriot-3 SAMS,surface-to-air missile system,Air-defence systems,2015,Yes,2.0,Yes,2018.0,No,New,55.0,55.0,110.0,No,W07,방호무기체계
+120,58236,United States,South Korea,Patriot-3 SAMS,surface-to-air missile system,Air-defence systems,2015,Yes,3.0,Yes,2019.0,No,New,55.0,55.0,165.0,No,W07,방호무기체계
+121,58236,United States,South Korea,Patriot-3 SAMS,surface-to-air missile system,Air-defence systems,2015,Yes,2.0,Yes,2020.0,No,New,55.0,55.0,110.0,No,W07,방호무기체계
+122,61189,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2012,Yes,4.0,No,2014.0,No,New,2.5,2.5,10.0,No,W04,함정무기체계
+123,61189,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2012,Yes,4.0,No,2017.0,No,New,2.5,2.5,10.0,No,W04,함정무기체계
+124,61189,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2012,Yes,8.0,No,2018.0,No,New,2.5,2.5,20.0,No,W04,함정무기체계
+125,63695,Israel,South Korea,M-2032,combat aircraft radar,Sensors,2020,Yes,1.0,No,2023.0,No,New,2.0,2.0,2.0,No,W02,감시ㆍ정찰무기체계
+126,63694,United States,South Korea,F-404 (8000),turbofan,Engines,2020,Yes,1.0,Yes,2023.0,No,New,2.2,2.2,2.2,Yes,W05,항공무기체계
+127,20260,United States,South Korea,F-100 EN (12000),turbofan,Engines,1991,No,3.0,Yes,2000.0,Yes,New,3.25,3.25,9.75,Yes,W05,항공무기체계
+128,20260,United States,South Korea,F-100 EN (12000),turbofan,Engines,1991,No,3.0,Yes,2001.0,Yes,New,3.25,3.25,9.75,Yes,W05,항공무기체계
+129,21033,Netherlands,South Korea,STIR,fire-control radar,Sensors,1992,Yes,2.0,No,2000.0,No,New,4.5,4.5,9.0,Yes,W04,함정무기체계
+130,21116,Germany,South Korea,Type-209-1200,submarine,Ships,1994,No,1.0,No,2001.0,Yes,New,110.0,110.0,110.0,Yes,W04,함정무기체계
+131,21116,Germany,South Korea,Type-209-1200,submarine,Ships,1994,No,1.0,No,2000.0,No,New,110.0,110.0,110.0,Yes,W04,함정무기체계
+132,22038,Netherlands,South Korea,MW-08,air-search radar,Sensors,1994,No,1.0,No,2000.0,No,New,6.0,6.0,6.0,Yes,W02,감시ㆍ정찰무기체계
+133,24105,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,1995,No,17.0,Yes,2000.0,No,New,1.0,1.0,17.0,Yes,W03,기동무기체계
+134,24105,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,1995,No,1.0,Yes,2001.0,No,New,1.0,1.0,1.0,Yes,W03,기동무기체계
+135,26478,Netherlands,South Korea,MW-08,air-search radar,Sensors,1999,No,1.0,No,2005.0,Yes,New,6.0,6.0,6.0,Yes,W02,감시ㆍ정찰무기체계
+136,26478,Netherlands,South Korea,MW-08,air-search radar,Sensors,1999,No,1.0,No,2003.0,No,New,6.0,6.0,6.0,Yes,W02,감시ㆍ정찰무기체계
+137,26478,Netherlands,South Korea,MW-08,air-search radar,Sensors,1999,No,1.0,No,2004.0,No,New,6.0,6.0,6.0,Yes,W02,감시ㆍ정찰무기체계
+138,26479,Netherlands,South Korea,STIR,fire-control radar,Sensors,1999,No,2.0,No,2005.0,Yes,New,4.5,4.5,9.0,Yes,W04,함정무기체계
+139,26479,Netherlands,South Korea,STIR,fire-control radar,Sensors,1999,No,2.0,No,2004.0,No,New,4.5,4.5,9.0,Yes,W04,함정무기체계
+140,26479,Netherlands,South Korea,STIR,fire-control radar,Sensors,1999,No,2.0,No,2003.0,No,New,4.5,4.5,9.0,Yes,W04,함정무기체계
+141,26480,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,1999,No,1.0,No,2005.0,Yes,New,5.25,5.25,5.25,Yes,W06,화력무기체계
+142,26480,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,1999,No,1.0,No,2003.0,No,New,5.25,5.25,5.25,Yes,W06,화력무기체계
+143,26480,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,1999,No,1.0,No,2004.0,No,New,5.25,5.25,5.25,Yes,W06,화력무기체계
+144,27312,Germany,South Korea,Bo-105,light helicopter,Aircraft,1997,No,10.0,No,2000.0,No,New,1.2,1.2,12.0,Yes,W05,항공무기체계
+145,29374,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2002,No,4.0,No,2005.0,No,New,70.0,70.0,280.0,Yes,W05,항공무기체계
+146,29374,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2002,No,14.0,No,2006.0,No,New,70.0,70.0,980.0,Yes,W05,항공무기체계
+147,29374,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2002,No,10.0,No,2008.0,No,New,70.0,70.0,700.0,Yes,W05,항공무기체계
+148,29374,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2002,No,12.0,Yes,2007.0,No,New,70.0,70.0,840.0,Yes,W05,항공무기체계
+149,31436,United States,South Korea,TPS-77,air-search radar,Sensors,2000,No,4.0,Yes,2002.0,No,New,11.0,11.0,44.0,Yes,W02,감시ㆍ정찰무기체계
+150,30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,12.0,Yes,2002.0,No,New,1.0,1.0,12.0,Yes,W03,기동무기체계
+151,30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,12.0,Yes,2003.0,No,New,1.0,1.0,12.0,Yes,W03,기동무기체계
+152,30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,12.0,Yes,2004.0,No,New,1.0,1.0,12.0,Yes,W03,기동무기체계
+153,30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,12.0,Yes,2005.0,No,New,1.0,1.0,12.0,Yes,W03,기동무기체계
+154,30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,9.0,Yes,2006.0,No,New,1.0,1.0,9.0,Yes,W03,기동무기체계
+155,30026,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2000,No,10.0,Yes,2001.0,Yes,New,1.0,1.0,10.0,Yes,W03,기동무기체계
+156,33678,United States,South Korea,TPS-77,air-search radar,Sensors,2002,No,3.0,Yes,2004.0,Yes,New,11.0,11.0,33.0,Yes,W02,감시ㆍ정찰무기체계
+157,40330,Netherlands,South Korea,MW-08,air-search radar,Sensors,2003,Yes,1.0,No,2007.0,No,New,6.0,6.0,6.0,Yes,W02,감시ㆍ정찰무기체계
+158,40283,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2007,No,3.0,Yes,2009.0,No,New,4.0,4.0,12.0,Yes,W02,감시ㆍ정찰무기체계
+159,40283,Sweden,South Korea,ARTHUR,artillery locating radar,Sensors,2007,No,3.0,Yes,2010.0,Yes,New,4.0,4.0,12.0,Yes,W02,감시ㆍ정찰무기체계
+160,64074,United States,South Korea,JDAM,guided bomb,Missiles,2018,No,1132.0,Yes,2019.0,No,New,0.02,0.02,22.64,No,W06,화력무기체계
+161,50748,United States,South Korea,SPG-62,fire-control radar,Sensors,2002,Yes,3.0,No,2010.0,No,New,4.5,4.5,13.5,No,W04,함정무기체계
+162,50748,United States,South Korea,SPG-62,fire-control radar,Sensors,2002,Yes,3.0,No,2008.0,No,New,4.5,4.5,13.5,No,W04,함정무기체계
+163,50748,United States,South Korea,SPG-62,fire-control radar,Sensors,2002,Yes,3.0,No,2012.0,No,New,4.5,4.5,13.5,No,W04,함정무기체계
+164,50749,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2002,Yes,4.0,No,2010.0,No,New,7.0,7.0,28.0,No,W04,함정무기체계
+165,50749,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2002,Yes,4.0,No,2008.0,No,New,7.0,7.0,28.0,No,W04,함정무기체계
+166,50749,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2002,Yes,4.0,No,2012.0,No,New,7.0,7.0,28.0,No,W04,함정무기체계
+167,50750,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2002,Yes,1.0,No,2008.0,No,New,5.25,5.25,5.25,No,W06,화력무기체계
+168,50750,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2002,Yes,1.0,No,2010.0,No,New,5.25,5.25,5.25,No,W06,화력무기체계
+169,50750,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2002,Yes,1.0,No,2012.0,No,New,5.25,5.25,5.25,No,W06,화력무기체계
+170,50756,United States,South Korea,SPS-67,sea-search radar,Sensors,2002,Yes,1.0,No,2008.0,No,New,1.0,1.0,1.0,No,W02,감시ㆍ정찰무기체계
+171,50756,United States,South Korea,SPS-67,sea-search radar,Sensors,2002,Yes,1.0,No,2010.0,No,New,1.0,1.0,1.0,No,W02,감시ㆍ정찰무기체계
+172,50756,United States,South Korea,SPS-67,sea-search radar,Sensors,2002,Yes,1.0,No,2012.0,No,New,1.0,1.0,1.0,No,W02,감시ㆍ정찰무기체계
+173,50757,United States,South Korea,SQS-53,anti-submarine sonar,Sensors,2002,Yes,1.0,No,2010.0,No,New,7.5,7.5,7.5,No,W02,감시ㆍ정찰무기체계
+174,50757,United States,South Korea,SQS-53,anti-submarine sonar,Sensors,2002,Yes,1.0,No,2008.0,No,New,7.5,7.5,7.5,No,W02,감시ㆍ정찰무기체계
+175,50757,United States,South Korea,SQS-53,anti-submarine sonar,Sensors,2002,Yes,1.0,No,2012.0,No,New,7.5,7.5,7.5,No,W02,감시ㆍ정찰무기체계
+176,40143,Netherlands,South Korea,SMART,air-search radar,Sensors,2003,No,1.0,No,2007.0,No,New,12.5,12.5,12.5,No,W02,감시ㆍ정찰무기체계
+177,60772,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2018,No,30.0,Yes,2020.0,Yes,New,0.18,0.18,5.4,No,W06,화력무기체계
+178,60772,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2018,No,30.0,Yes,2021.0,Yes,New,0.18,0.18,5.4,No,W06,화력무기체계
+179,40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,83.0,Yes,2011.0,Yes,Second hand,0.75,0.3,24.9,No,W07,방호무기체계
+180,40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,82.0,Yes,2008.0,No,Second hand,0.75,0.3,24.6,No,W07,방호무기체계
+181,40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,83.0,Yes,2009.0,Yes,Second hand,0.75,0.3,24.9,No,W07,방호무기체계
+182,40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,69.0,Yes,2012.0,No,Second hand,0.75,0.3,20.7,No,W07,방호무기체계
+183,40335,Germany,South Korea,MIM-104A Patriot,surface-to-air missile,Missiles,2007,Yes,83.0,Yes,2010.0,Yes,Second hand,0.75,0.3,24.9,No,W07,방호무기체계
+184,59897,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2016,Yes,17.0,No,2021.0,No,New,0.3,0.3,5.1,No,W07,방호무기체계
+185,51216,Israel,South Korea,EL/M-2080 Green Pine,air-search radar,Sensors,2009,No,2.0,No,2012.0,No,New,17.5,17.5,35.0,No,W02,감시ㆍ정찰무기체계
+186,24103,United States,South Korea,RH-800RA,reconnaissance aircraft,Aircraft,1996,No,4.0,No,2000.0,No,New,30.0,30.0,120.0,No,W05,항공무기체계
+187,24103,United States,South Korea,RH-800RA,reconnaissance aircraft,Aircraft,1996,No,4.0,Yes,2001.0,No,New,30.0,30.0,120.0,No,W05,항공무기체계
+188,52568,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2009,Yes,1.0,No,2013.0,No,New,5.25,5.25,5.25,No,W06,화력무기체계
+189,52568,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2009,Yes,1.0,No,2014.0,No,New,5.25,5.25,5.25,No,W06,화력무기체계
+190,52568,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2009,Yes,2.0,No,2015.0,No,New,5.25,5.25,10.5,No,W06,화력무기체계
+191,52568,United States,South Korea,Mk-45 127mm,naval gun,Naval weapons,2009,Yes,2.0,No,2016.0,No,New,5.25,5.25,10.5,No,W06,화력무기체계
+192,53900,United States,South Korea,Phalanx,naval gun,Naval weapons,2011,No,1.0,No,2013.0,No,New,7.0,7.0,7.0,No,W06,화력무기체계
+193,53900,United States,South Korea,Phalanx,naval gun,Naval weapons,2011,No,1.0,No,2014.0,No,New,7.0,7.0,7.0,No,W06,화력무기체계
+194,53900,United States,South Korea,Phalanx,naval gun,Naval weapons,2011,No,2.0,No,2015.0,No,New,7.0,7.0,14.0,No,W06,화력무기체계
+195,53900,United States,South Korea,Phalanx,naval gun,Naval weapons,2011,No,2.0,No,2016.0,No,New,7.0,7.0,14.0,No,W06,화력무기체계
+196,54338,Germany,South Korea,ship engine 4001-6000,ship engine,Engines,2011,No,1.0,No,2017.0,No,New,1.5,1.5,1.5,No,W04,함정무기체계
+197,54338,Germany,South Korea,ship engine 4001-6000,ship engine,Engines,2011,No,1.0,No,2018.0,No,New,1.5,1.5,1.5,No,W04,함정무기체계
+198,54338,Germany,South Korea,ship engine 4001-6000,ship engine,Engines,2011,No,1.0,No,2021.0,No,New,1.5,1.5,1.5,No,W04,함정무기체계
+199,54449,United States,South Korea,GBU-28,guided bomb,Missiles,2011,No,150.0,Yes,2013.0,Yes,New,0.1,0.1,15.0,No,W06,화력무기체계
+200,55721,United States,South Korea,aircraft engine 1001-2000,aircraft engine,Engines,2012,Yes,16.0,Yes,2016.0,No,New,0.5,0.5,8.0,No,W05,항공무기체계
+201,56045,United States,South Korea,APG-78 Longbow,combat helicopter radar,Sensors,2013,No,6.0,Yes,2017.0,No,New,3.0,3.0,18.0,No,W02,감시ㆍ정찰무기체계
+202,56042,United States,South Korea,aircraft engine 2001-3000,aircraft engine,Engines,2013,No,2.0,Yes,2016.0,Yes,New,0.75,0.75,1.5,No,W05,항공무기체계
+203,24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8.0,Yes,2000.0,No,New,10.0,10.0,80.0,Yes,W07,방호무기체계
+204,24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8.0,Yes,2001.0,No,New,10.0,10.0,80.0,Yes,W07,방호무기체계
+205,24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8.0,Yes,2002.0,No,New,10.0,10.0,80.0,Yes,W07,방호무기체계
+206,24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8.0,Yes,2003.0,No,New,10.0,10.0,80.0,Yes,W07,방호무기체계
+207,24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,8.0,Yes,2004.0,No,New,10.0,10.0,80.0,Yes,W07,방호무기체계
+208,24118,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,1997,Yes,2.0,Yes,2005.0,Yes,New,10.0,10.0,20.0,Yes,W07,방호무기체계
+209,28207,United States,South Korea,F-16C Block-50,fighter/ground-attack aircraft,Aircraft,2000,No,10.0,Yes,2003.0,No,New,31.0,31.0,310.0,Yes,W05,항공무기체계
+210,28207,United States,South Korea,F-16C Block-50,fighter/ground-attack aircraft,Aircraft,2000,No,10.0,Yes,2004.0,No,New,31.0,31.0,310.0,Yes,W05,항공무기체계
+211,32331,United States,South Korea,AGM-84H SLAM-ER,air-to-surface missile,Missiles,2003,Yes,18.0,No,2006.0,No,New,1.25,1.25,22.5,No,W06,화력무기체계
+212,32331,United States,South Korea,AGM-84H SLAM-ER,air-to-surface missile,Missiles,2003,Yes,18.0,Yes,2007.0,No,New,1.25,1.25,22.5,No,W06,화력무기체계
+213,32331,United States,South Korea,AGM-84H SLAM-ER,air-to-surface missile,Missiles,2003,Yes,11.0,Yes,2008.0,No,New,1.25,1.25,13.75,No,W06,화력무기체계
+214,35020,United States,South Korea,F-404 (8000),turbofan,Engines,2003,Yes,10.0,Yes,2006.0,No,New,2.2,2.2,22.0,No,W05,항공무기체계
+215,35020,United States,South Korea,F-404 (8000),turbofan,Engines,2003,Yes,12.0,Yes,2007.0,No,New,2.2,2.2,26.4,No,W05,항공무기체계
+216,35020,United States,South Korea,F-404 (8000),turbofan,Engines,2003,Yes,5.0,Yes,2008.0,No,New,2.2,2.2,11.0,No,W05,항공무기체계
+217,36325,United States,South Korea,RQ-4 Global Hawk,reconnaissance drone,Aircraft,2014,No,1.0,No,2019.0,No,New,35.0,35.0,35.0,Yes,W05,항공무기체계
+218,36325,United States,South Korea,RQ-4 Global Hawk,reconnaissance drone,Aircraft,2014,No,3.0,No,2020.0,No,New,35.0,35.0,105.0,Yes,W05,항공무기체계
+219,36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,2.0,No,2008.0,No,New,2.5,2.5,5.0,No,W04,함정무기체계
+220,36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,14.0,No,2011.0,No,New,2.5,2.5,35.0,No,W04,함정무기체계
+221,36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,2.0,No,2012.0,No,New,2.5,2.5,5.0,No,W04,함정무기체계
+222,36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,6.0,No,2013.0,No,New,2.5,2.5,15.0,No,W04,함정무기체계
+223,36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,10.0,No,2014.0,No,New,2.5,2.5,25.0,No,W04,함정무기체계
+224,36389,Germany,South Korea,ship engine 6001-8000,ship engine,Engines,2005,Yes,2.0,No,2018.0,No,New,2.5,2.5,5.0,No,W04,함정무기체계
+225,36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,10.0,Yes,2014.0,No,New,1.5,1.5,15.0,No,W04,함정무기체계
+226,36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,6.0,No,2013.0,No,New,1.5,1.5,9.0,No,W04,함정무기체계
+227,36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,2.0,No,2012.0,No,New,1.5,1.5,3.0,No,W04,함정무기체계
+228,36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,14.0,No,2011.0,No,New,1.5,1.5,21.0,No,W04,함정무기체계
+229,36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,2.0,No,2008.0,No,New,1.5,1.5,3.0,No,W04,함정무기체계
+230,36393,United States,South Korea,ship engine 4001-6000,ship engine,Engines,2005,Yes,2.0,No,2018.0,No,New,1.5,1.5,3.0,No,W04,함정무기체계
+231,36602,United States,South Korea,Paveway,guided bomb,Missiles,2004,No,50.0,Yes,2005.0,Yes,New,0.02,0.02,1.0,No,W06,화력무기체계
+232,36874,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2004,Yes,53.0,Yes,2008.0,Yes,New,0.3,0.3,15.9,No,W07,방호무기체계
+233,36874,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2004,Yes,53.0,Yes,2007.0,Yes,New,0.3,0.3,15.9,No,W07,방호무기체계
+234,36874,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2004,Yes,53.0,Yes,2006.0,Yes,New,0.3,0.3,15.9,No,W07,방호무기체계
+235,50127,Germany,South Korea,AIM-9L/I Sidewinder,short-range air-to-air missile,Missiles,2010,Yes,88.0,Yes,2012.0,No,New,0.12,0.12,10.56,No,W06,화력무기체계
+236,50280,United States,South Korea,JDAM,guided bomb,Missiles,2008,Yes,140.0,Yes,2010.0,No,New,0.02,0.02,2.8,No,W06,화력무기체계
+237,50280,United States,South Korea,JDAM,guided bomb,Missiles,2008,Yes,140.0,Yes,2011.0,Yes,New,0.02,0.02,2.8,No,W06,화력무기체계
+238,50281,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2008,Yes,1.0,Yes,2012.0,Yes,New,0.6,0.6,0.6,No,W06,화력무기체계
+239,50281,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2008,Yes,12.0,No,2011.0,No,New,0.6,0.6,7.2,No,W06,화력무기체계
+240,50281,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2008,Yes,26.0,No,2014.0,No,New,0.6,0.6,15.6,No,W06,화력무기체계
+241,50281,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2008,Yes,86.0,Yes,2015.0,Yes,New,0.6,0.6,51.6,No,W06,화력무기체계
+242,51218,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2010,No,62.0,Yes,2012.0,Yes,New,0.3,0.3,18.6,No,W07,방호무기체계
+243,51625,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2012,No,3.0,No,2012.0,No,New,0.18,0.18,0.54,No,W06,화력무기체계
+244,51625,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2012,No,52.0,Yes,2013.0,No,New,0.18,0.18,9.36,No,W06,화력무기체계
+245,54627,United States,South Korea,Paveway,guided bomb,Missiles,2011,No,150.0,Yes,2013.0,Yes,New,0.02,0.02,3.0,No,W06,화력무기체계
+246,54628,United States,South Korea,Paveway,guided bomb,Missiles,2011,Yes,107.0,No,2011.0,No,New,0.02,0.02,2.14,No,W06,화력무기체계
+247,54818,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2012,Yes,11.0,No,2016.0,No,New,1.0,1.0,11.0,No,W06,화력무기체계
+248,54818,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2012,Yes,5.0,No,2017.0,No,New,1.0,1.0,5.0,No,W06,화력무기체계
+249,54818,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2012,Yes,2.0,Yes,2018.0,Yes,New,1.0,1.0,2.0,No,W06,화력무기체계
+250,56043,United States,South Korea,AGM-114 Hellfire-2,anti-tank/air-to-surface missile,Missiles,2013,No,100.0,Yes,2016.0,No,New,0.05,0.05,5.0,No,W06,화력무기체계
+251,56043,United States,South Korea,AGM-114 Hellfire-2,anti-tank/air-to-surface missile,Missiles,2013,No,188.0,Yes,2017.0,Yes,New,0.05,0.05,9.4,No,W06,화력무기체계
+252,55430,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2011,No,19.0,Yes,2013.0,Yes,New,0.3,0.3,5.7,No,W07,방호무기체계
+253,55836,France,South Korea,FLASH,anti-submarine sonar,Sensors,2013,No,8.0,Yes,2016.0,No,New,2.0,2.0,16.0,No,W02,감시ㆍ정찰무기체계
+254,56954,Israel,South Korea,Spike-NLOS,air-to-surface/surface-to-surface missile,Missiles,2013,No,14.0,Yes,2016.0,Yes,New,0.15,0.15,2.1,No,W06,화력무기체계
+255,56954,Israel,South Korea,Spike-NLOS,air-to-surface/surface-to-surface missile,Missiles,2013,No,46.0,No,2015.0,No,New,0.15,0.15,6.9,No,W06,화력무기체계
+256,57035,United States,South Korea,aircraft engine 3001-4500,aircraft engine,Engines,2013,Yes,5.0,Yes,2014.0,Yes,Second hand,1.1,0.44,2.2,No,W05,항공무기체계
+257,57082,Israel,South Korea,SandCat Spike-NLOS,surface-to-surface missile launcher,Artillery,2011,No,4.0,No,2013.0,No,New,0.4,0.4,1.6,No,W06,화력무기체계
+258,57140,United States,South Korea,AGM-65 Maverick,air-to-surface missile,Missiles,2014,No,50.0,Yes,2015.0,Yes,New,0.15,0.15,7.5,No,W06,화력무기체계
+259,57140,United States,South Korea,AGM-65 Maverick,air-to-surface missile,Missiles,2014,No,50.0,Yes,2016.0,Yes,New,0.15,0.15,7.5,No,W06,화력무기체계
+260,25817,Indonesia,South Korea,CN-235 -,transport aircraft,Aircraft,1997,No,2.0,No,2001.0,No,New,9.0,9.0,18.0,No,W05,항공무기체계
+261,25817,Indonesia,South Korea,CN-235 -,transport aircraft,Aircraft,1997,No,6.0,No,2002.0,No,New,9.0,9.0,54.0,No,W05,항공무기체계
+262,56249,United States,South Korea,GBU-39 SDB,guided glide bomb,Missiles,2018,Yes,271.0,Yes,2019.0,Yes,New,0.02,0.02,5.42,No,W06,화력무기체계
+263,56249,United States,South Korea,GBU-39 SDB,guided glide bomb,Missiles,2018,Yes,271.0,Yes,2020.0,Yes,New,0.02,0.02,5.42,No,W06,화력무기체계
+264,54356,United States,South Korea,AH-64E Apache,combat helicopter,Aircraft,2013,No,18.0,Yes,2016.0,No,New,15.0,15.0,270.0,Yes,W05,항공무기체계
+265,54356,United States,South Korea,AH-64E Apache,combat helicopter,Aircraft,2013,No,18.0,Yes,2017.0,No,New,15.0,15.0,270.0,Yes,W05,항공무기체계
+266,28676,United States,South Korea,MIM-104 PAC-2,surface-to-air missile,Missiles,2008,No,32.0,Yes,2010.0,Yes,New,1.0,1.0,32.0,No,W07,방호무기체계
+267,28676,United States,South Korea,MIM-104 PAC-2,surface-to-air missile,Missiles,2008,No,32.0,Yes,2011.0,Yes,New,1.0,1.0,32.0,No,W07,방호무기체계
+268,62352,United Kingdom,South Korea,MT-30 (50000),gas turbine,Engines,2018,Yes,4.0,No,2023.0,No,New,12.0,12.0,48.0,No,W04,함정무기체계
+269,39326,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2006,No,48.0,Yes,2008.0,Yes,New,0.3,0.3,14.4,No,W07,방호무기체계
+270,53483,Austria,South Korea,Camcopter S-100,reconnaissance drone,Aircraft,2011,No,3.0,Yes,2012.0,Yes,New,0.2,0.2,0.6,No,W05,항공무기체계
+271,56250,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2013,Yes,40.0,Yes,2016.0,Yes,New,0.18,0.18,7.2,No,W06,화력무기체계
+272,56250,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2013,Yes,36.0,Yes,2017.0,Yes,New,0.18,0.18,6.48,No,W06,화력무기체계
+273,51740,United States,South Korea,JDAM,guided bomb,Missiles,2012,No,246.0,Yes,2013.0,Yes,New,0.02,0.02,4.92,No,W06,화력무기체계
+274,39538,United States,South Korea,JDAM,guided bomb,Missiles,2003,No,14.0,Yes,2006.0,Yes,New,0.02,0.02,0.28,No,W06,화력무기체계
+275,58735,United States,South Korea,MaxxPro,armoured personnel carrier,Armoured vehicles,2010,Yes,10.0,Yes,2011.0,Yes,New,0.32,0.32,3.2,No,W03,기동무기체계
+276,56248,United States,South Korea,JDAM,guided bomb,Missiles,2013,No,210.0,Yes,2014.0,Yes,New,0.02,0.02,4.2,No,W06,화력무기체계
+277,62422,United States,South Korea,JDAM,guided bomb,Missiles,2017,No,290.0,Yes,2018.0,Yes,New,0.02,0.02,5.8,No,W06,화력무기체계
+278,34229,Germany,South Korea,Taurus,air-to-surface missile,Missiles,2013,No,28.0,Yes,2016.0,No,New,0.7,0.7,19.6,No,W06,화력무기체계
+279,34229,Germany,South Korea,Taurus,air-to-surface missile,Missiles,2013,No,149.0,Yes,2017.0,No,New,0.7,0.7,104.3,No,W06,화력무기체계
+280,54448,United States,South Korea,CBU-97,guided bomb,Missiles,2014,No,361.0,Yes,2016.0,No,New,0.15,0.15,54.15,No,W06,화력무기체계
+281,35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,12.0,Yes,2010.0,No,New,2.2,2.2,26.4,Yes,W05,항공무기체계
+282,35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,12.0,Yes,2009.0,No,New,2.2,2.2,26.4,Yes,W05,항공무기체계
+283,35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,10.0,Yes,2008.0,No,New,2.2,2.2,22.0,Yes,W05,항공무기체계
+284,35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,12.0,Yes,2011.0,No,New,2.2,2.2,26.4,Yes,W05,항공무기체계
+285,35021,United States,South Korea,F-404 (8000),turbofan,Engines,2006,Yes,11.0,Yes,2012.0,No,New,2.2,2.2,24.2,Yes,W05,항공무기체계
+286,30027,United States,South Korea,ATACMS Block-1A,surface-to-surface missile,Missiles,2001,No,111.0,Yes,2004.0,Yes,New,2.0,2.0,222.0,No,W06,화력무기체계
+287,37306,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,1993,Yes,2.0,No,2000.0,No,New,1.2,1.2,2.4,Yes,W04,함정무기체계
+288,32716,United States,South Korea,K-1 chassis,tank chassis,Armoured vehicles,1989,No,18.0,No,2004.0,No,New,1.25,1.25,22.5,Yes,W03,기동무기체계
+289,32716,United States,South Korea,K-1 chassis,tank chassis,Armoured vehicles,1989,No,17.0,Yes,2005.0,No,New,1.25,1.25,21.25,Yes,W03,기동무기체계
+290,32716,United States,South Korea,K-1 chassis,tank chassis,Armoured vehicles,1989,No,10.0,Yes,2006.0,No,New,1.25,1.25,12.5,Yes,W03,기동무기체계
+291,37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10.0,Yes,2006.0,No,New,0.05,0.05,0.5,Yes,W03,기동무기체계
+292,37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10.0,Yes,2000.0,No,New,0.05,0.05,0.5,Yes,W03,기동무기체계
+293,37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10.0,Yes,2001.0,No,New,0.05,0.05,0.5,Yes,W03,기동무기체계
+294,37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10.0,Yes,2002.0,No,New,0.05,0.05,0.5,Yes,W03,기동무기체계
+295,37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10.0,Yes,2003.0,No,New,0.05,0.05,0.5,Yes,W03,기동무기체계
+296,37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10.0,Yes,2004.0,No,New,0.05,0.05,0.5,Yes,W03,기동무기체계
+297,37830,Germany,South Korea,vehicle engine 301-400,vehicle engine,Engines,1984,Yes,10.0,Yes,2005.0,No,New,0.05,0.05,0.5,Yes,W03,기동무기체계
+298,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2010.0,Yes,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+299,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2009.0,Yes,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+300,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2008.0,Yes,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+301,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2007.0,Yes,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+302,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2006.0,Yes,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+303,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2005.0,Yes,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+304,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2004.0,No,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+305,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2003.0,No,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+306,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2002.0,No,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+307,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2001.0,No,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+308,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2000.0,No,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+309,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2011.0,Yes,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+310,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,12.0,Yes,2013.0,Yes,New,0.08,0.08,0.96,Yes,W03,기동무기체계
+311,62647,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,1995,Yes,10.0,Yes,2014.0,Yes,New,0.08,0.08,0.8,Yes,W03,기동무기체계
+312,33320,Russia,South Korea,T-80U,tank,Armoured vehicles,2002,No,2.0,No,2005.0,No,New,4.0,4.0,8.0,No,W03,기동무기체계
+313,33320,Russia,South Korea,T-80U,tank,Armoured vehicles,2002,No,8.0,Yes,2006.0,No,New,4.0,4.0,32.0,No,W03,기동무기체계
+314,60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,8.0,Yes,2021.0,No,New,0.25,0.25,2.0,No,W04,함정무기체계
+315,60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,8.0,Yes,2020.0,No,New,0.25,0.25,2.0,No,W04,함정무기체계
+316,60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,6.0,Yes,2019.0,No,New,0.25,0.25,1.5,No,W04,함정무기체계
+317,60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,2.0,No,2017.0,No,New,0.25,0.25,0.5,No,W04,함정무기체계
+318,60571,United States,South Korea,ship engine 1001-2500,ship engine,Engines,2015,Yes,8.0,Yes,2022.0,No,New,0.25,0.25,2.0,No,W04,함정무기체계
+319,57712,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2015,Yes,72.0,Yes,2018.0,Yes,New,0.18,0.18,12.96,No,W06,화력무기체계
+320,60870,Germany,South Korea,ship engine 8001-11000,ship engine,Engines,2013,Yes,4.0,No,2016.0,No,New,3.0,3.0,12.0,No,W04,함정무기체계
+321,57014,unknown supplier(s),South Korea,An-2,light transport aircraft,Aircraft,2003,Yes,3.0,Yes,2003.0,Yes,Second hand,1.0,0.4,1.2,No,W05,항공무기체계
+322,57014,unknown supplier(s),South Korea,An-2,light transport aircraft,Aircraft,2003,Yes,5.0,Yes,2004.0,Yes,Second hand,1.0,0.4,2.0,No,W05,항공무기체계
+323,57014,unknown supplier(s),South Korea,An-2,light transport aircraft,Aircraft,2003,Yes,2.0,Yes,2005.0,Yes,Second hand,1.0,0.4,0.8,No,W05,항공무기체계
+324,33321,Russia,South Korea,BMP-3,infantry fighting vehicle,Armoured vehicles,2002,No,17.0,No,2005.0,No,New,1.5,1.5,25.5,No,W03,기동무기체계
+325,33321,Russia,South Korea,BMP-3,infantry fighting vehicle,Armoured vehicles,2002,No,20.0,Yes,2006.0,No,New,1.5,1.5,30.0,No,W03,기동무기체계
+326,33531,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2004,No,16.0,No,2006.0,No,New,0.18,0.18,2.88,No,W06,화력무기체계
+327,33531,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2004,No,89.0,Yes,2007.0,No,New,0.18,0.18,16.02,No,W06,화력무기체계
+328,33572,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2002,No,72.0,Yes,2005.0,Yes,New,0.6,0.6,43.2,No,W06,화력무기체계
+329,33572,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2002,No,75.0,Yes,2006.0,No,New,0.6,0.6,45.0,No,W06,화력무기체계
+330,33573,Russia,South Korea,Metis-M,anti-tank missile,Missiles,2002,No,500.0,Yes,2003.0,Yes,New,0.02,0.02,10.0,No,W06,화력무기체계
+331,33573,Russia,South Korea,Metis-M,anti-tank missile,Missiles,2002,No,500.0,Yes,2004.0,No,New,0.02,0.02,10.0,No,W06,화력무기체계
+332,33573,Russia,South Korea,Metis-M,anti-tank missile,Missiles,2002,No,500.0,Yes,2005.0,Yes,New,0.02,0.02,10.0,No,W06,화력무기체계
+333,33573,Russia,South Korea,Metis-M,anti-tank missile,Missiles,2002,No,500.0,Yes,2006.0,No,New,0.02,0.02,10.0,No,W06,화력무기체계
+334,33747,Russia,South Korea,Murena,landing craft,Ships,2002,No,1.0,No,2005.0,No,New,14.0,14.0,14.0,No,W04,함정무기체계
+335,33747,Russia,South Korea,Murena,landing craft,Ships,2002,No,2.0,No,2006.0,No,New,14.0,14.0,28.0,No,W04,함정무기체계
+336,34020,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,2001,Yes,18.0,Yes,2003.0,Yes,New,0.9,0.9,16.2,No,W06,화력무기체계
+337,34009,United States,South Korea,Tiger Eyes,aircraft electro-optical system,Sensors,2002,No,4.0,Yes,2005.0,Yes,New,3.0,3.0,12.0,No,W02,감시ㆍ정찰무기체계
+338,34009,United States,South Korea,Tiger Eyes,aircraft electro-optical system,Sensors,2002,No,14.0,Yes,2006.0,Yes,New,3.0,3.0,42.0,No,W02,감시ㆍ정찰무기체계
+339,34009,United States,South Korea,Tiger Eyes,aircraft electro-optical system,Sensors,2002,No,12.0,Yes,2007.0,Yes,New,3.0,3.0,36.0,No,W02,감시ㆍ정찰무기체계
+340,34009,United States,South Korea,Tiger Eyes,aircraft electro-optical system,Sensors,2002,No,10.0,Yes,2008.0,Yes,New,3.0,3.0,30.0,No,W02,감시ㆍ정찰무기체계
+341,34313,Germany,South Korea,Patriot SAMS,surface-to-air missile system,Air-defence systems,2007,Yes,3.0,No,2008.0,No,Second hand,47.0,18.8,56.4,No,W07,방호무기체계
+342,34313,Germany,South Korea,Patriot SAMS,surface-to-air missile system,Air-defence systems,2007,Yes,5.0,Yes,2009.0,No,Second hand,47.0,18.8,94.0,No,W07,방호무기체계
+343,37310,Germany,South Korea,DSQS-23,anti-submarine sonar,Sensors,1999,Yes,1.0,No,2003.0,No,New,5.0,5.0,5.0,No,W02,감시ㆍ정찰무기체계
+344,37310,Germany,South Korea,DSQS-23,anti-submarine sonar,Sensors,1999,Yes,1.0,No,2004.0,No,New,5.0,5.0,5.0,No,W02,감시ㆍ정찰무기체계
+345,37310,Germany,South Korea,DSQS-23,anti-submarine sonar,Sensors,1999,Yes,1.0,No,2005.0,Yes,New,5.0,5.0,5.0,No,W02,감시ㆍ정찰무기체계
+346,62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,2.0,Yes,2018.0,Yes,New,4.0,4.0,8.0,No,W05,항공무기체계
+347,62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,1.0,Yes,2019.0,Yes,New,4.0,4.0,4.0,No,W05,항공무기체계
+348,62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,1.0,Yes,2020.0,Yes,New,4.0,4.0,4.0,No,W05,항공무기체계
+349,62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,1.0,Yes,2021.0,Yes,New,4.0,4.0,4.0,No,W05,항공무기체계
+350,62335,United States,South Korea,F-135-100 (19500),turbofan,Engines,2014,No,1.0,Yes,2022.0,Yes,New,4.0,4.0,4.0,No,W05,항공무기체계
+351,33195,Russia,South Korea,IL-103,light aircraft,Aircraft,2002,No,3.0,Yes,2005.0,Yes,New,0.15,0.15,0.45,No,W05,항공무기체계
+352,33195,Russia,South Korea,IL-103,light aircraft,Aircraft,2002,No,20.0,Yes,2006.0,No,New,0.15,0.15,3.0,No,W05,항공무기체계
+353,35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,25.0,Yes,2007.0,Yes,New,0.14,0.14,3.5,No,W07,방호무기체계
+354,35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,25.0,Yes,2008.0,Yes,New,0.14,0.14,3.5,No,W07,방호무기체계
+355,35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,30.0,Yes,2009.0,Yes,New,0.14,0.14,4.2,No,W07,방호무기체계
+356,35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,25.0,Yes,2010.0,Yes,New,0.14,0.14,3.5,No,W07,방호무기체계
+357,35658,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2004,Yes,25.0,Yes,2011.0,Yes,New,0.14,0.14,3.5,No,W07,방호무기체계
+358,64180,United States,South Korea,APS-153,maritime patrol aircraft radar,Sensors,2020,Yes,1.0,Yes,2025.0,Yes,New,2.0,2.0,2.0,No,W02,감시ㆍ정찰무기체계
+359,56044,United States,South Korea,Stinger,portable surface-to-air missile,Missiles,2015,No,30.0,Yes,2016.0,No,New,0.08,0.08,2.4,No,W07,방호무기체계
+360,56044,United States,South Korea,Stinger,portable surface-to-air missile,Missiles,2015,No,33.0,Yes,2017.0,No,New,0.08,0.08,2.64,No,W07,방호무기체계
+361,34824,United States,South Korea,CH-47D Chinook,transport helicopter,Aircraft,2013,Yes,14.0,No,2014.0,No,Second hand,18.0,7.2,100.8,No,W05,항공무기체계
+362,24398,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,1994,Yes,12.0,Yes,2000.0,Yes,New,0.9,0.9,10.8,No,W06,화력무기체계
+363,24398,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,1994,Yes,11.0,Yes,2002.0,Yes,New,0.9,0.9,9.9,No,W06,화력무기체계
+364,24398,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,1994,Yes,13.0,Yes,2004.0,Yes,New,0.9,0.9,11.7,No,W06,화력무기체계
+365,24398,United States,South Korea,Harpoon Block-1,anti-ship missile,Missiles,1994,Yes,5.0,Yes,2001.0,No,New,0.9,0.9,4.5,No,W06,화력무기체계
+366,39626,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2008,Yes,100.0,Yes,2010.0,Yes,New,0.18,0.18,18.0,No,W06,화력무기체계
+367,39626,United States,South Korea,AIM-9X Sidewinder,long-range air-to-air missile,Missiles,2008,Yes,2.0,No,2011.0,No,New,0.18,0.18,0.36,No,W06,화력무기체계
+368,54450,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2009,Yes,10.0,Yes,2010.0,No,New,1.0,1.0,10.0,No,W02,감시ㆍ정찰무기체계
+369,54450,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2009,Yes,10.0,Yes,2011.0,Yes,New,1.0,1.0,10.0,No,W02,감시ㆍ정찰무기체계
+370,54450,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2009,Yes,10.0,Yes,2012.0,Yes,New,1.0,1.0,10.0,No,W02,감시ㆍ정찰무기체계
+371,54450,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2009,Yes,10.0,Yes,2013.0,Yes,New,1.0,1.0,10.0,No,W02,감시ㆍ정찰무기체계
+372,57623,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2013,No,15.0,Yes,2015.0,No,New,1.0,1.0,15.0,No,W02,감시ㆍ정찰무기체계
+373,57623,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2013,No,20.0,Yes,2016.0,No,New,1.0,1.0,20.0,No,W02,감시ㆍ정찰무기체계
+374,57623,United States,South Korea,AAQ-33 Sniper ATP,aircraft electro-optical system,Sensors,2013,No,15.0,Yes,2017.0,No,New,1.0,1.0,15.0,No,W02,감시ㆍ정찰무기체계
+375,56155,United States,South Korea,MIM-104 PAC-2,surface-to-air missile,Missiles,2014,No,50.0,Yes,2016.0,Yes,New,1.0,1.0,50.0,No,W07,방호무기체계
+376,56155,United States,South Korea,MIM-104 PAC-2,surface-to-air missile,Missiles,2014,No,62.0,Yes,2017.0,Yes,New,1.0,1.0,62.0,No,W07,방호무기체계
+377,51244,United States,South Korea,Harpoon Block-2,anti-ship/land-attack missile,Missiles,2008,No,59.0,Yes,2011.0,No,New,1.0,1.0,59.0,No,W06,화력무기체계
+378,52216,United Kingdom,South Korea,AW-159 Wildcat ASW -,anti-submarine helicopter,Aircraft,2013,No,8.0,No,2016.0,No,New,14.0,14.0,112.0,No,W05,항공무기체계
+379,61053,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,2017,Yes,6.0,No,2021.0,No,New,1.2,1.2,7.2,No,W04,함정무기체계
+380,61053,Germany,South Korea,ship engine 2501-4000,ship engine,Engines,2017,Yes,8.0,Yes,2023.0,No,New,1.2,1.2,9.6,No,W04,함정무기체계
+381,53155,Israel,South Korea,Spike-NLOS,air-to-surface/surface-to-surface missile,Missiles,2011,No,67.0,No,2013.0,No,New,0.15,0.15,10.05,No,W06,화력무기체계
+382,60308,Germany,South Korea,Taurus,air-to-surface missile,Missiles,2018,No,10.0,No,2019.0,No,New,0.7,0.7,7.0,No,W06,화력무기체계
+383,60308,Germany,South Korea,Taurus,air-to-surface missile,Missiles,2018,No,80.0,No,2020.0,No,New,0.7,0.7,56.0,No,W06,화력무기체계
+384,35304,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2008,No,6.0,No,2010.0,No,New,70.0,70.0,420.0,Yes,W05,항공무기체계
+385,35304,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2008,No,11.0,No,2011.0,No,New,70.0,70.0,770.0,Yes,W05,항공무기체계
+386,35304,United States,South Korea,F-15E Strike Eagle,fighter/ground-attack aircraft,Aircraft,2008,No,4.0,No,2012.0,No,New,70.0,70.0,280.0,Yes,W05,항공무기체계
+387,39327,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,2003,No,16.0,Yes,2006.0,Yes,New,10.0,10.0,160.0,Yes,W07,방호무기체계
+388,39327,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,2003,No,17.0,Yes,2007.0,No,New,10.0,10.0,170.0,Yes,W07,방호무기체계
+389,39327,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,2003,No,17.0,Yes,2008.0,No,New,10.0,10.0,170.0,Yes,W07,방호무기체계
+390,39327,France,South Korea,Crotale-NG SAMS,surface-to-air missile system,Air-defence systems,2003,No,16.0,Yes,2009.0,No,New,10.0,10.0,160.0,Yes,W07,방호무기체계
+391,20259,United States,South Korea,F-16C Block-50,fighter/ground-attack aircraft,Aircraft,1991,No,18.0,Yes,2000.0,No,New,31.0,31.0,558.0,Yes,W05,항공무기체계
+392,20259,United States,South Korea,F-16C Block-50,fighter/ground-attack aircraft,Aircraft,1991,No,4.0,Yes,2001.0,No,New,31.0,31.0,124.0,Yes,W05,항공무기체계
+393,39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,5.0,Yes,2006.0,No,New,1.0,1.0,5.0,Yes,W03,기동무기체계
+394,39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,20.0,Yes,2007.0,No,New,1.0,1.0,20.0,Yes,W03,기동무기체계
+395,39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,20.0,Yes,2008.0,No,New,1.0,1.0,20.0,Yes,W03,기동무기체계
+396,39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,20.0,Yes,2009.0,Yes,New,1.0,1.0,20.0,Yes,W03,기동무기체계
+397,39144,United States,South Korea,AAV-7A1,armoured personnel carrier,Armoured vehicles,2006,No,10.0,Yes,2010.0,Yes,New,1.0,1.0,10.0,Yes,W03,기동무기체계
+398,31284,Germany,South Korea,Type-214,submarine,Ships,2000,No,1.0,No,2007.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+399,31284,Germany,South Korea,Type-214,submarine,Ships,2000,No,1.0,No,2008.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+400,31284,Germany,South Korea,Type-214,submarine,Ships,2000,No,1.0,No,2009.0,No,New,275.0,275.0,275.0,Yes,W04,함정무기체계
+401,30638,United States,South Korea,B-737 AEW,airborne early-warning aircraft,Aircraft,2006,No,2.0,No,2011.0,No,New,250.0,250.0,500.0,Yes,W05,항공무기체계
+402,30638,United States,South Korea,B-737 AEW,airborne early-warning aircraft,Aircraft,2006,No,2.0,No,2012.0,No,New,250.0,250.0,500.0,Yes,W05,항공무기체계
+403,58137,France,South Korea,Vampyr,air-search system,Sensors,2005,Yes,1.0,No,2008.0,No,New,2.0,2.0,2.0,No,W02,감시ㆍ정찰무기체계
+404,58137,France,South Korea,Vampyr,air-search system,Sensors,2005,Yes,1.0,No,2010.0,No,New,2.0,2.0,2.0,No,W02,감시ㆍ정찰무기체계
+405,58137,France,South Korea,Vampyr,air-search system,Sensors,2005,Yes,1.0,No,2012.0,No,New,2.0,2.0,2.0,No,W02,감시ㆍ정찰무기체계
+406,58138,France,South Korea,Vampyr,air-search system,Sensors,2003,Yes,1.0,No,2007.0,No,New,2.0,2.0,2.0,No,W02,감시ㆍ정찰무기체계
+407,62534,United States,South Korea,GMLRS,guided rocket,Missiles,2018,No,500.0,Yes,2020.0,No,New,0.08,0.08,40.0,No,W06,화력무기체계
+408,62534,United States,South Korea,GMLRS,guided rocket,Missiles,2018,No,500.0,Yes,2022.0,Yes,New,0.08,0.08,40.0,No,W06,화력무기체계
+409,25432,United Kingdom,South Korea,Super Lynx ASW -,anti-submarine helicopter,Aircraft,1997,No,7.0,No,2000.0,No,New,13.5,13.5,94.5,No,W05,항공무기체계
+410,25432,United Kingdom,South Korea,Super Lynx ASW -,anti-submarine helicopter,Aircraft,1997,No,3.0,Yes,2001.0,No,New,13.5,13.5,40.5,No,W05,항공무기체계
+411,53901,United States,South Korea,Phalanx,naval gun,Naval weapons,2014,No,2.0,No,2018.0,No,New,7.0,7.0,14.0,No,W06,화력무기체계
+412,53901,United States,South Korea,Phalanx,naval gun,Naval weapons,2014,No,3.0,No,2021.0,No,New,7.0,7.0,21.0,No,W06,화력무기체계
+413,53901,United States,South Korea,Phalanx,naval gun,Naval weapons,2014,No,4.0,No,2023.0,No,New,7.0,7.0,28.0,No,W06,화력무기체계
+414,25661,France,South Korea,Mistral SAM,portable surface-to-air missile,Missiles,1997,Yes,3.0,Yes,2000.0,Yes,New,0.09,0.09,0.27,No,W07,방호무기체계
+415,26477,United States,South Korea,SPS-49,air-search radar,Sensors,1999,Yes,1.0,No,2003.0,No,New,5.0,5.0,5.0,No,W02,감시ㆍ정찰무기체계
+416,26477,United States,South Korea,SPS-49,air-search radar,Sensors,1999,Yes,1.0,No,2004.0,No,New,5.0,5.0,5.0,No,W02,감시ㆍ정찰무기체계
+417,26477,United States,South Korea,SPS-49,air-search radar,Sensors,1999,Yes,1.0,No,2005.0,Yes,New,5.0,5.0,5.0,No,W02,감시ㆍ정찰무기체계
+418,26481,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,1999,No,1.0,No,2003.0,No,New,10.0,10.0,10.0,No,W06,화력무기체계
+419,26481,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,1999,No,1.0,No,2004.0,No,New,10.0,10.0,10.0,No,W06,화력무기체계
+420,26481,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,1999,No,1.0,No,2005.0,Yes,New,10.0,10.0,10.0,No,W06,화력무기체계
+421,27106,United States,South Korea,F-110 (13500),turbofan,Engines,2001,Yes,2.0,Yes,2005.0,Yes,New,3.25,3.25,6.5,Yes,W05,항공무기체계
+422,27106,United States,South Korea,F-110 (13500),turbofan,Engines,2001,Yes,2.0,Yes,2006.0,Yes,New,3.25,3.25,6.5,Yes,W05,항공무기체계
+423,27106,United States,South Korea,F-110 (13500),turbofan,Engines,2001,Yes,2.0,Yes,2007.0,Yes,New,3.25,3.25,6.5,Yes,W05,항공무기체계
+424,27106,United States,South Korea,F-110 (13500),turbofan,Engines,2001,Yes,2.0,Yes,2008.0,Yes,New,3.25,3.25,6.5,Yes,W05,항공무기체계
+425,27314,United States,South Korea,TOW,anti-tank missile,Missiles,2000,No,135.0,Yes,2001.0,Yes,New,0.01,0.01,1.35,No,W06,화력무기체계
+426,27314,United States,South Korea,TOW,anti-tank missile,Missiles,2000,No,135.0,Yes,2002.0,Yes,New,0.01,0.01,1.35,No,W06,화력무기체계
+427,27430,United Kingdom,South Korea,Sea Skua,anti-ship missile,Missiles,1997,Yes,50.0,Yes,2000.0,Yes,New,0.3,0.3,15.0,No,W06,화력무기체계
+428,28593,United States,South Korea,AIM-120A AMRAAM,long-range air-to-air missile,Missiles,2000,Yes,100.0,No,2000.0,No,New,0.4,0.4,40.0,No,W06,화력무기체계
+429,29240,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2000,No,14.0,Yes,2003.0,No,New,0.3,0.3,4.2,No,W07,방호무기체계
+430,29240,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2000,No,64.0,No,2004.0,No,New,0.3,0.3,19.2,No,W07,방호무기체계
+431,29240,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2000,No,32.0,No,2005.0,No,New,0.3,0.3,9.6,No,W07,방호무기체계
+432,29704,Russia,South Korea,Ka-32,transport helicopter,Aircraft,1996,Yes,4.0,Yes,2000.0,Yes,New,7.25,7.25,29.0,No,W05,항공무기체계
+433,29749,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2001,No,24.0,Yes,2004.0,Yes,New,0.14,0.14,3.36,No,W07,방호무기체계
+434,29749,United States,South Korea,RIM-116A RAM,surface-to-air missile,Missiles,2001,No,40.0,Yes,2005.0,No,New,0.14,0.14,5.6,No,W07,방호무기체계
+435,29956,Germany,South Korea,SUT,anti-ship/anti-submarine torpedo,Missiles,1987,Yes,28.0,Yes,2000.0,Yes,New,1.1,1.1,30.8,Yes,W06,화력무기체계
+436,29956,Germany,South Korea,SUT,anti-ship/anti-submarine torpedo,Missiles,1987,Yes,27.0,Yes,2001.0,Yes,New,1.1,1.1,29.7,Yes,W06,화력무기체계
+437,30054,United States,South Korea,M-270 MLRS,multiple rocket launcher,Artillery,2002,No,4.0,Yes,2002.0,No,New,2.2,2.2,8.8,No,W06,화력무기체계
+438,30054,United States,South Korea,M-270 MLRS,multiple rocket launcher,Artillery,2002,No,17.0,Yes,2003.0,No,New,2.2,2.2,37.4,No,W06,화력무기체계
+439,30054,United States,South Korea,M-270 MLRS,multiple rocket launcher,Artillery,2002,No,8.0,Yes,2004.0,No,New,2.2,2.2,17.6,No,W06,화력무기체계
+440,31213,United States,South Korea,Shadow-400,reconnaissance drone,Aircraft,2000,No,2.0,Yes,2001.0,Yes,New,0.15,0.15,0.3,No,W05,항공무기체계
+441,31213,United States,South Korea,Shadow-400,reconnaissance drone,Aircraft,2000,No,2.0,Yes,2002.0,Yes,New,0.15,0.15,0.3,No,W05,항공무기체계
+442,31780,Russia,South Korea,Ka-32,transport helicopter,Aircraft,2002,No,3.0,Yes,2004.0,No,New,7.25,7.25,21.75,No,W05,항공무기체계
+443,31780,Russia,South Korea,Ka-32,transport helicopter,Aircraft,2002,No,4.0,Yes,2005.0,No,New,7.25,7.25,29.0,No,W05,항공무기체계
+444,32123,United States,South Korea,APG-67,combat aircraft radar,Sensors,2006,Yes,11.0,Yes,2011.0,No,New,2.5,2.5,27.5,No,W02,감시ㆍ정찰무기체계
+445,32123,United States,South Korea,APG-67,combat aircraft radar,Sensors,2006,Yes,11.0,Yes,2012.0,No,New,2.5,2.5,27.5,No,W02,감시ㆍ정찰무기체계
+446,32258,United States,South Korea,SPY-1D,air-search radar,Sensors,2002,Yes,1.0,No,2008.0,No,New,22.0,22.0,22.0,No,W02,감시ㆍ정찰무기체계
+447,32258,United States,South Korea,SPY-1D,air-search radar,Sensors,2002,Yes,1.0,No,2010.0,No,New,22.0,22.0,22.0,No,W02,감시ㆍ정찰무기체계
+448,32258,United States,South Korea,SPY-1D,air-search radar,Sensors,2002,Yes,1.0,No,2012.0,No,New,22.0,22.0,22.0,No,W02,감시ㆍ정찰무기체계
+449,35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25.0,Yes,2000.0,Yes,New,0.35,0.35,8.75,No,W06,화력무기체계
+450,35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25.0,Yes,2001.0,Yes,New,0.35,0.35,8.75,No,W06,화력무기체계
+451,35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25.0,Yes,2002.0,Yes,New,0.35,0.35,8.75,No,W06,화력무기체계
+452,35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25.0,Yes,2003.0,Yes,New,0.35,0.35,8.75,No,W06,화력무기체계
+453,35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25.0,Yes,2004.0,Yes,New,0.35,0.35,8.75,No,W06,화력무기체계
+454,35238,United States,South Korea,Mk-46 Mod-5 NEARTIP,anti-submarine torpedo,Missiles,1995,Yes,25.0,Yes,2005.0,Yes,New,0.35,0.35,8.75,No,W06,화력무기체계
+455,35440,France,South Korea,AS-565,helicopter,Aircraft,2002,Yes,2.0,No,2003.0,No,New,3.25,3.25,6.5,No,W05,항공무기체계
+456,35440,France,South Korea,AS-565,helicopter,Aircraft,2002,Yes,2.0,No,2005.0,No,New,3.25,3.25,6.5,No,W05,항공무기체계
+457,35440,France,South Korea,AS-565,helicopter,Aircraft,2002,Yes,1.0,No,2006.0,No,New,3.25,3.25,3.25,No,W05,항공무기체계
+458,62762,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2019,No,30.0,Yes,2021.0,Yes,New,0.6,0.6,18.0,No,W06,화력무기체계
+459,62762,United States,South Korea,AIM-120C AMRAAM,long-range air-to-air missile,Missiles,2019,No,30.0,Yes,2022.0,Yes,New,0.6,0.6,18.0,No,W06,화력무기체계
+460,59372,United States,South Korea,Bell-505 Jet Ranger X,light helicopter,Aircraft,2022,No,3.0,Yes,2023.0,No,New,0.9,0.9,2.7,No,W05,항공무기체계
+461,60791,United States,South Korea,MIM-104 PAC-3 MSE,anti-ballistic missile missile,Missiles,2019,Yes,64.0,Yes,2020.0,No,New,1.5,1.5,96.0,No,W07,방호무기체계
+462,56156,United States,South Korea,MIM-104 PAC-3 MSE,anti-ballistic missile missile,Missiles,2015,No,20.0,Yes,2017.0,Yes,New,1.5,1.5,30.0,No,W07,방호무기체계
+463,56156,United States,South Korea,MIM-104 PAC-3 MSE,anti-ballistic missile missile,Missiles,2015,No,64.0,Yes,2018.0,No,New,1.5,1.5,96.0,No,W07,방호무기체계
+464,56156,United States,South Korea,MIM-104 PAC-3 MSE,anti-ballistic missile missile,Missiles,2015,No,52.0,Yes,2019.0,No,New,1.5,1.5,78.0,No,W07,방호무기체계
+465,62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25.0,Yes,2004.0,Yes,New,0.08,0.08,2.0,Yes,W03,기동무기체계
+466,62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25.0,Yes,2005.0,Yes,New,0.08,0.08,2.0,Yes,W03,기동무기체계
+467,62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25.0,Yes,2006.0,No,New,0.08,0.08,2.0,Yes,W03,기동무기체계
+468,62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,26.0,Yes,2007.0,No,New,0.08,0.08,2.08,Yes,W03,기동무기체계
+469,62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25.0,Yes,2008.0,No,New,0.08,0.08,2.0,Yes,W03,기동무기체계
+470,62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25.0,Yes,2009.0,No,New,0.08,0.08,2.0,Yes,W03,기동무기체계
+471,62176,Germany,South Korea,vehicle engine 401-600,vehicle engine,Engines,2002,Yes,25.0,Yes,2010.0,No,New,0.08,0.08,2.0,Yes,W03,기동무기체계
+472,22039,Italy,South Korea,Compact 127mm/54,naval gun,Naval weapons,1992,No,1.0,No,2000.0,No,New,5.25,5.25,5.25,No,W06,화력무기체계
+473,22896,United States,South Korea,SPS-49,air-search radar,Sensors,1994,No,1.0,No,2000.0,No,New,5.0,5.0,5.0,No,W02,감시ㆍ정찰무기체계
+474,23133,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,1995,No,2.0,No,2000.0,No,New,10.0,10.0,20.0,No,W06,화력무기체계
+475,24855,Israel,South Korea,Popeye,air-to-surface missile,Missiles,1997,Yes,100.0,Yes,2002.0,Yes,New,0.9,0.9,90.0,No,W06,화력무기체계
+476,57392,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,2002,No,1.0,No,2008.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+477,57392,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,2002,No,1.0,No,2010.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+478,57392,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,2002,No,1.0,No,2012.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+479,57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1.0,No,2003.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+480,57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1.0,No,2004.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+481,57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1.0,No,2005.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+482,57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1.0,No,2006.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+483,57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1.0,No,2007.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+484,57393,United States,South Korea,MK-41 SAMS,naval surface-to-air missile system,Naval weapons,1999,Yes,1.0,No,2008.0,No,New,20.0,20.0,20.0,No,W07,방호무기체계
+485,55892,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2009,Yes,2.0,No,2013.0,No,New,7.0,7.0,14.0,No,W04,함정무기체계
+486,55892,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2009,Yes,2.0,No,2014.0,No,New,7.0,7.0,14.0,No,W04,함정무기체계
+487,55892,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2009,Yes,4.0,No,2015.0,No,New,7.0,7.0,28.0,No,W04,함정무기체계
+488,55892,United States,South Korea,LM-2500 (30001-35000),gas turbine,Engines,2009,Yes,4.0,No,2016.0,No,New,7.0,7.0,28.0,No,W04,함정무기체계
+489,57872,France,South Korea,EC-155,helicopter,Aircraft,2022,No,2.0,No,2024.0,Yes,New,3.75,3.75,7.5,Yes,W05,항공무기체계
+490,35237,United States,South Korea,APG-83 SABR,combat aircraft radar,Sensors,2015,Yes,15.0,Yes,2021.0,Yes,New,2.5,2.5,37.5,No,W02,감시ㆍ정찰무기체계
+491,35237,United States,South Korea,APG-83 SABR,combat aircraft radar,Sensors,2015,Yes,35.0,Yes,2022.0,No,New,2.5,2.5,87.5,No,W02,감시ㆍ정찰무기체계
+492,35237,United States,South Korea,APG-83 SABR,combat aircraft radar,Sensors,2015,Yes,35.0,Yes,2023.0,No,New,2.5,2.5,87.5,No,W02,감시ㆍ정찰무기체계
+493,39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,50.0,Yes,2009.0,Yes,New,0.3,0.3,15.0,No,W07,방호무기체계
+494,39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,24.0,Yes,2011.0,No,New,0.3,0.3,7.2,No,W07,방호무기체계
+495,39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,56.0,No,2012.0,No,New,0.3,0.3,16.8,No,W07,방호무기체계
+496,39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,30.0,No,2013.0,No,New,0.3,0.3,9.0,No,W07,방호무기체계
+497,39625,United States,South Korea,SM-2MR,surface-to-air missile,Missiles,2008,No,50.0,Yes,2010.0,Yes,New,0.3,0.3,15.0,No,W07,방호무기체계
+498,25431,Israel,South Korea,Harpy,loitering munition,Missiles,1997,No,48.0,No,2000.0,No,New,0.4,0.4,19.2,No,W06,화력무기체계
+499,34065,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,2003,No,2.0,No,2007.0,No,New,10.0,10.0,20.0,No,W06,화력무기체계
+500,34065,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,2003,No,1.0,No,2008.0,No,New,10.0,10.0,10.0,No,W06,화력무기체계
+501,34065,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,2003,No,1.0,No,2010.0,No,New,10.0,10.0,10.0,No,W06,화력무기체계
+502,34065,Netherlands,South Korea,Goalkeeper,naval gun,Naval weapons,2003,No,1.0,No,2012.0,No,New,10.0,10.0,10.0,No,W06,화력무기체계
+503,61869,Israel,South Korea,M-2248,multi-function radar,Sensors,2015,Yes,1.0,No,2021.0,No,New,30.0,30.0,30.0,No,W04,함정무기체계
+504,34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,7.0,No,2011.0,No,New,2.5,2.5,17.5,Yes,W04,함정무기체계
+505,34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,1.0,No,2012.0,No,New,2.5,2.5,2.5,Yes,W04,함정무기체계
+506,34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,3.0,No,2013.0,No,New,2.5,2.5,7.5,Yes,W04,함정무기체계
+507,34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,1.0,No,2008.0,No,New,2.5,2.5,2.5,Yes,W04,함정무기체계
+508,34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,1.0,No,2018.0,No,New,2.5,2.5,2.5,Yes,W04,함정무기체계
+509,34771,Sweden,South Korea,CEROS-200,fire-control radar,Sensors,2005,No,5.0,No,2014.0,No,New,2.5,2.5,12.5,Yes,W04,함정무기체계
+510,50282,United States,South Korea,AGM-65 Maverick,air-to-surface missile,Missiles,2009,No,35.0,Yes,2011.0,Yes,New,0.15,0.15,5.25,No,W06,화력무기체계
